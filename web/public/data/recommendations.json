@@ -431,21 +431,21 @@
   },
   {
     "rank": 44,
-    "tool_id": "cc1dd61aa26f6e76",
-    "name": "vitali87/code-graph-rag",
-    "url": "https://github.com/vitali87/code-graph-rag",
-    "category": "mcp_server",
-    "letter": "A",
-    "score": 0.895,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 45,
     "tool_id": "d4f28533cc199068",
     "name": "onehumanbeing/esp32-iphone-agent",
     "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
     "category": "mcp_server",
     "letter": "B",
+    "score": 0.895,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 45,
+    "tool_id": "cc1dd61aa26f6e76",
+    "name": "vitali87/code-graph-rag",
+    "url": "https://github.com/vitali87/code-graph-rag",
+    "category": "mcp_server",
+    "letter": "A",
     "score": 0.895,
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
