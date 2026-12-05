@@ -301,6 +301,16 @@
   },
   {
     "rank": 31,
+    "tool_id": "55c54dad5239a906",
+    "name": "MODSetter/SurfSense",
+    "url": "https://github.com/MODSetter/SurfSense",
+    "category": "mcp_server",
+    "letter": "A",
+    "score": 0.9,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 32,
     "tool_id": "f620f34044905e6d",
     "name": "ruvnet/RuView",
     "url": "https://github.com/ruvnet/RuView",
@@ -310,7 +320,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 32,
+    "rank": 33,
     "tool_id": "813339bf946b6ad4",
     "name": "vercel-labs/agent-desktop",
     "url": "https://github.com/vercel-labs/agent-desktop",
@@ -320,7 +330,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 33,
+    "rank": 34,
     "tool_id": "19016c866a0d1ec8",
     "name": "nexu-io/openmotion",
     "url": "https://github.com/nexu-io/openmotion",
@@ -330,7 +340,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 34,
+    "rank": 35,
     "tool_id": "d17f6c3688498011",
     "name": "erkamyaman/rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
@@ -340,27 +350,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 35,
-    "tool_id": "d3b36e6b8ed2339f",
-    "name": "gitroomhq/postiz-app",
-    "url": "https://github.com/gitroomhq/postiz-app",
-    "category": "mcp_server",
-    "letter": "A",
-    "score": 0.9,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
     "rank": 36,
-    "tool_id": "a9d491f862c84e11",
-    "name": "atuinsh/atuin",
-    "url": "https://github.com/atuinsh/atuin",
-    "category": "mcp_server",
-    "letter": "B",
-    "score": 0.9,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 37,
     "tool_id": "f933fe3d93f01fa3",
     "name": "mdiri-ai/SoduWork",
     "url": "https://github.com/mdiri-ai/SoduWork",
@@ -370,7 +360,27 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
+    "rank": 37,
+    "tool_id": "d3b36e6b8ed2339f",
+    "name": "gitroomhq/postiz-app",
+    "url": "https://github.com/gitroomhq/postiz-app",
+    "category": "mcp_server",
+    "letter": "A",
+    "score": 0.9,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
     "rank": 38,
+    "tool_id": "a9d491f862c84e11",
+    "name": "atuinsh/atuin",
+    "url": "https://github.com/atuinsh/atuin",
+    "category": "mcp_server",
+    "letter": "B",
+    "score": 0.9,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 39,
     "tool_id": "0034d907fd694f2a",
     "name": "strands-agents/harness-sdk",
     "url": "https://github.com/strands-agents/harness-sdk",
@@ -380,7 +390,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 39,
+    "rank": 40,
     "tool_id": "3cd7896e5e5210b2",
     "name": "vastsa/PI-Desktop",
     "url": "https://github.com/vastsa/PI-Desktop",
@@ -390,7 +400,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 40,
+    "rank": 41,
     "tool_id": "be01399faa544c95",
     "name": "KKKKhazix/agent-autoloop",
     "url": "https://github.com/KKKKhazix/agent-autoloop",
@@ -400,7 +410,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 41,
+    "rank": 42,
     "tool_id": "890c6b05cb614f32",
     "name": "n8n-io/nod",
     "url": "https://github.com/n8n-io/nod",
@@ -410,17 +420,17 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 42,
+    "rank": 43,
     "tool_id": "f4a38fa8704ab8f2",
     "name": "EL4CTEO/fast-anything",
     "url": "https://github.com/EL4CTEO/fast-anything",
     "category": "mcp_server",
     "letter": "B",
-    "score": 0.896,
+    "score": 0.897,
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 43,
+    "rank": 44,
     "tool_id": "2c9e9d9199c516b1",
     "name": "oomol-lab/open-connector",
     "url": "https://github.com/oomol-lab/open-connector",
@@ -430,7 +440,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 44,
+    "rank": 45,
     "tool_id": "1127cde22877e06f",
     "name": "vAPI-Network/vapi-network",
     "url": "https://github.com/vAPI-Network/vapi-network",
@@ -440,7 +450,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 45,
+    "rank": 46,
     "tool_id": "d4f28533cc199068",
     "name": "onehumanbeing/esp32-iphone-agent",
     "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
@@ -450,7 +460,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 46,
+    "rank": 47,
     "tool_id": "5720873393b5d31a",
     "name": "TabularisDB/tabularis",
     "url": "https://github.com/TabularisDB/tabularis",
@@ -460,7 +470,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA,tool-scout"
   },
   {
-    "rank": 47,
+    "rank": 48,
     "tool_id": "cc1dd61aa26f6e76",
     "name": "vitali87/code-graph-rag",
     "url": "https://github.com/vitali87/code-graph-rag",
@@ -470,7 +480,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 48,
+    "rank": 49,
     "tool_id": "4b88c907cbb197eb",
     "name": "IvanMurzak/Unity-MCP",
     "url": "https://github.com/IvanMurzak/Unity-MCP",
@@ -480,22 +490,12 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 49,
+    "rank": 50,
     "tool_id": "fde34a7e3988221b",
     "name": "gary23w/f-ck_data_brokers",
     "url": "https://github.com/gary23w/f-ck_data_brokers",
     "category": "mcp_server",
     "letter": "A",
-    "score": 0.894,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 50,
-    "tool_id": "9214bed5700ce3f3",
-    "name": "gptme/gptme",
-    "url": "https://github.com/gptme/gptme",
-    "category": "harness",
-    "letter": "B",
     "score": 0.894,
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   }
