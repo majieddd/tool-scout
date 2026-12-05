@@ -411,6 +411,16 @@
   },
   {
     "rank": 42,
+    "tool_id": "7ee877929909ac4f",
+    "name": "open-multi-agent/open-multi-agent",
+    "url": "https://github.com/open-multi-agent/open-multi-agent",
+    "category": "mcp_server",
+    "letter": "A",
+    "score": 0.897,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 43,
     "tool_id": "890c6b05cb614f32",
     "name": "n8n-io/nod",
     "url": "https://github.com/n8n-io/nod",
@@ -420,7 +430,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 43,
+    "rank": 44,
     "tool_id": "f4a38fa8704ab8f2",
     "name": "EL4CTEO/fast-anything",
     "url": "https://github.com/EL4CTEO/fast-anything",
@@ -430,7 +440,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 44,
+    "rank": 45,
     "tool_id": "2c9e9d9199c516b1",
     "name": "oomol-lab/open-connector",
     "url": "https://github.com/oomol-lab/open-connector",
@@ -440,7 +450,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 45,
+    "rank": 46,
     "tool_id": "1127cde22877e06f",
     "name": "vAPI-Network/vapi-network",
     "url": "https://github.com/vAPI-Network/vapi-network",
@@ -450,7 +460,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 46,
+    "rank": 47,
     "tool_id": "d4f28533cc199068",
     "name": "onehumanbeing/esp32-iphone-agent",
     "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
@@ -460,7 +470,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 47,
+    "rank": 48,
     "tool_id": "5720873393b5d31a",
     "name": "TabularisDB/tabularis",
     "url": "https://github.com/TabularisDB/tabularis",
@@ -470,7 +480,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA,tool-scout"
   },
   {
-    "rank": 48,
+    "rank": 49,
     "tool_id": "cc1dd61aa26f6e76",
     "name": "vitali87/code-graph-rag",
     "url": "https://github.com/vitali87/code-graph-rag",
@@ -480,23 +490,13 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 49,
-    "tool_id": "4b88c907cbb197eb",
-    "name": "IvanMurzak/Unity-MCP",
-    "url": "https://github.com/IvanMurzak/Unity-MCP",
-    "category": "mcp_server",
-    "letter": "B",
-    "score": 0.894,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
     "rank": 50,
-    "tool_id": "fde34a7e3988221b",
-    "name": "gary23w/f-ck_data_brokers",
-    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "tool_id": "c12cde44c23f185d",
+    "name": "ag2ai/ag2",
+    "url": "https://github.com/ag2ai/ag2",
     "category": "mcp_server",
     "letter": "A",
-    "score": 0.894,
+    "score": 0.895,
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   }
 ]
