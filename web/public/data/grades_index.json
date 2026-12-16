@@ -115,9 +115,9 @@
     "total": 18.0
   },
   "c09a4031cfb8a9fe": {
-    "letter": "A",
-    "color": "#10B981",
-    "total": 18.67
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 17.67
   },
   "97b40ddf3091619a": {
     "letter": "A",
@@ -212,7 +212,7 @@
   "e9bd56980089a493": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.52
+    "total": 10.51
   },
   "bfbf9dff025b048d": {
     "letter": "C",
@@ -252,12 +252,12 @@
   "918dda28e9b98040": {
     "letter": "A",
     "color": "#10B981",
-    "total": 18.35
+    "total": 19.35
   },
   "3f1f5ef14d7cfa88": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.37
+    "total": 17.87
   },
   "3b1f4f16db75f85d": {
     "letter": "D",
@@ -282,7 +282,7 @@
   "0b7fc85ee589bb40": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.27
+    "total": 13.26
   },
   "d0a15238a1ff75e8": {
     "letter": "B",
@@ -345,9 +345,9 @@
     "total": 12.15
   },
   "e9d5ad37c81430e2": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 8.5
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.0
   },
   "2dbee48db93a13c8": {
     "letter": "D",
@@ -357,7 +357,7 @@
   "0fc409e5e6c13f08": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.22
+    "total": 13.21
   },
   "8cae1eb7c7dba1c8": {
     "letter": "B",
@@ -372,7 +372,7 @@
   "b5e90b4f9b24804f": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.03
+    "total": 14.53
   },
   "9f4d86b174eb8aee": {
     "letter": "C",
@@ -387,7 +387,7 @@
   "759099aedfa79d2c": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.27
+    "total": 17.77
   },
   "1e77cf45f15d0e18": {
     "letter": "B",
@@ -417,7 +417,7 @@
   "f0c9f91bf5e418f1": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.6
+    "total": 8.59
   },
   "fdd10a9cf3bab09b": {
     "letter": "A",
@@ -477,7 +477,7 @@
   "ceb37d1528fbfb37": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.5
+    "total": 15.5
   },
   "7574c5db3db84bea": {
     "letter": "B",
@@ -682,7 +682,7 @@
   "b58b93d01106b754": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.0
+    "total": 10.5
   },
   "265979f30e151a5a": {
     "letter": "B",
@@ -707,12 +707,12 @@
   "a226e1c1bec7cf93": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.0
+    "total": 16.33
   },
   "1495243e363d2545": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.4
+    "total": 12.39
   },
   "f3242063cd5448c5": {
     "letter": "B",
@@ -792,7 +792,7 @@
   "ed3af7101b6026c8": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.86
+    "total": 10.85
   },
   "321a08bb6dd93295": {
     "letter": "C",
@@ -802,7 +802,7 @@
   "0a0363891e795536": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.86
+    "total": 13.85
   },
   "dbc3b5ab53f291e7": {
     "letter": "C",
@@ -867,7 +867,7 @@
   "2eb9ac8b3a0d1fe2": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.44
+    "total": 14.44
   },
   "e52084afdfe0ba4e": {
     "letter": "C",
@@ -882,7 +882,7 @@
   "c42d8da2c5c86e87": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.64
+    "total": 12.63
   },
   "086a7f6f8a7b15bd": {
     "letter": "C",
@@ -967,7 +967,7 @@
   "0ee16e96c91a5ab4": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.4
+    "total": 11.39
   },
   "06337ddc98d16a3e": {
     "letter": "B",
@@ -1052,7 +1052,7 @@
   "80d50d945e609a99": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.2
+    "total": 16.2
   },
   "5148f92fb9046860": {
     "letter": "D",
@@ -1077,7 +1077,7 @@
   "c5b16dccc4fe7f98": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.17
+    "total": 10.16
   },
   "024205b20e6c3ee7": {
     "letter": "C",
@@ -1087,7 +1087,7 @@
   "ed426ecf9dc2d8fc": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.81
+    "total": 14.82
   },
   "c914b299fab537e1": {
     "letter": "C",
@@ -1202,7 +1202,7 @@
   "ec2362da7a19915b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.65
+    "total": 9.64
   },
   "6bbffbfecef50505": {
     "letter": "D",
@@ -1287,12 +1287,12 @@
   "9e229a33f8fe8a79": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.12
+    "total": 12.11
   },
   "5e6981ad9b5693f2": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.22
+    "total": 9.21
   },
   "d7a5a1b9ed403452": {
     "letter": "D",
@@ -1317,7 +1317,7 @@
   "58bfc705669d3b7d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.57
+    "total": 9.56
   },
   "a49aab8065e393eb": {
     "letter": "D",
@@ -1342,7 +1342,7 @@
   "34b0996b768271f1": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.38
+    "total": 17.88
   },
   "a5e78c2bb040266e": {
     "letter": "B",
@@ -1352,7 +1352,7 @@
   "f871688a6f01ae61": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.6
+    "total": 10.59
   },
   "c71d458b0075ee66": {
     "letter": "D",
@@ -1362,7 +1362,7 @@
   "92895381767257bf": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.13
+    "total": 17.13
   },
   "3703eafca234f57b": {
     "letter": "B",
@@ -1372,7 +1372,7 @@
   "dbc33a2953ad83e7": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.63
+    "total": 9.46
   },
   "fbb652b50a868df4": {
     "letter": "C",
@@ -1392,7 +1392,7 @@
   "2d36812e3e2e96b1": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.27
+    "total": 11.27
   },
   "f3b0b8ce153b6d71": {
     "letter": "B",
@@ -1402,7 +1402,7 @@
   "c22936e651215742": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.19
+    "total": 11.69
   },
   "b210b3692fb1de9a": {
     "letter": "D",
@@ -1422,12 +1422,12 @@
   "975e587c60e44ca6": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.33
+    "total": 11.83
   },
   "8250f1495a088b04": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.23
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.23
   },
   "24930b856de80f02": {
     "letter": "C",
@@ -1442,7 +1442,7 @@
   "21bad51c5f0ec242": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.89
+    "total": 15.89
   },
   "c000dfa0814abf4d": {
     "letter": "D",
@@ -1457,12 +1457,12 @@
   "a53886ec72ebcb1d": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.38
+    "total": 12.88
   },
   "66025c45a01eca00": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.88
+    "total": 16.38
   },
   "6ba397acf21ac837": {
     "letter": "B",
@@ -1482,12 +1482,12 @@
   "500c27961fda44f5": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.06
+    "total": 9.56
   },
   "6cc58ffb923cfad6": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.44
+    "total": 12.94
   },
   "ef2c5aee76b7f19e": {
     "letter": "C",
@@ -1497,7 +1497,7 @@
   "7ab4321f415de06a": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.82
+    "total": 15.32
   },
   "be5d3ffdcbf790e6": {
     "letter": "C",
@@ -1515,14 +1515,14 @@
     "total": 10.32
   },
   "e49b973af6ff0ca5": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 8.05
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.38
   },
   "090fd697563ae6b4": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.1
+    "total": 15.09
   },
   "6537a4cd32121367": {
     "letter": "B",
@@ -1567,7 +1567,7 @@
   "d251f4b195e7837e": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.16
+    "total": 10.15
   },
   "d2089c3f436e2260": {
     "letter": "C",
@@ -1582,7 +1582,7 @@
   "4aaccc0df09b8b3e": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.46
+    "total": 9.45
   },
   "f640d368a849f38f": {
     "letter": "C",
@@ -1637,12 +1637,12 @@
   "f82b2598324b94bd": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.37
+    "total": 17.87
   },
   "b5139361de4ff44c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.97
+    "total": 9.96
   },
   "7bb423d5b9ea2ee6": {
     "letter": "B",
@@ -1707,7 +1707,7 @@
   "9d50b8792200cb9c": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.07
+    "total": 12.57
   },
   "3a7b96d6fc663430": {
     "letter": "D",
@@ -1737,7 +1737,7 @@
   "24ceeafbc1e00ef6": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.16
+    "total": 11.66
   },
   "3c3ddeea39d83dc4": {
     "letter": "D",
@@ -2872,82 +2872,82 @@
   "a8b1b1ef2a76bc2c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.86
+    "total": 8.85
   },
   "29f8f428197f2d33": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "6dd721e8451e79ca": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "e045c66c7981fdf9": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "f54287ccdd687117": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "a84e1624d7142732": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "f3c412ee81f5f7ca": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "96dbfd0cc2a8b424": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "d47c0fd7044d5ce2": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "0ddcfb0b7e6ee28d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "0da66b3a09b8fab9": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "a898ae27458dd9a8": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "ec18e0a9200b373a": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "5e73ba042f2c86f6": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "4527ba1b74e5d080": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "46dbedbd1729740e": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.36
+    "total": 8.35
   },
   "766f5482888eaf59": {
     "letter": "C",
@@ -3032,7 +3032,7 @@
   "a9e613235f470b03": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.82
+    "total": 9.81
   },
   "b1d901fdb965b406": {
     "letter": "D",
@@ -3397,7 +3397,7 @@
   "e26651689f8d7298": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.75
+    "total": 15.08
   },
   "060f073a3e80b0d4": {
     "letter": "B",
@@ -3472,7 +3472,7 @@
   "7e69c36d72bbad4d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.52
+    "total": 9.51
   },
   "0fe99eb810aa1f2b": {
     "letter": "C",
@@ -3500,14 +3500,14 @@
     "total": 13.92
   },
   "63e8569f80bf5552": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 12.75
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.75
   },
   "24662eeac2d6348e": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.96
+    "total": 8.95
   },
   "f11d873e3f987494": {
     "letter": "B",
@@ -3547,7 +3547,7 @@
   "c26a4fda8232dbeb": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.23
+    "total": 11.73
   },
   "9b6e92a808b064f9": {
     "letter": "B",
@@ -3567,7 +3567,7 @@
   "55bec2efd5398b97": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.96
+    "total": 8.95
   },
   "f8311fa343f0b2fa": {
     "letter": "F",
@@ -3622,7 +3622,7 @@
   "a2770753a52dff66": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.01
+    "total": 9.0
   },
   "e8ff4082b45730d1": {
     "letter": "C",
@@ -3657,7 +3657,7 @@
   "ab1418740eaee0c4": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.08
+    "total": 8.08
   },
   "1303c01e21c0a5fc": {
     "letter": "F",
@@ -3667,12 +3667,12 @@
   "36f8f1d44dc8bd68": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.25
+    "total": 12.58
   },
   "5bf319037e3db8e5": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 2.65
+    "total": 2.64
   },
   "a2bfe1253bb42fbc": {
     "letter": "F",
@@ -3702,12 +3702,12 @@
   "302d4aaa01c012a0": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.08
+    "total": 8.08
   },
   "ab11431d96e85533": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.08
+    "total": 8.08
   },
   "130f6fd6b211fcd2": {
     "letter": "F",
@@ -3767,7 +3767,7 @@
   "ec454827b9110378": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.08
+    "total": 9.08
   },
   "6cee2aeb03237527": {
     "letter": "F",
@@ -3802,12 +3802,12 @@
   "8915cdf4364af9d3": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 3.02
+    "total": 3.01
   },
   "c481f989585263e3": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.75
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.75
   },
   "5d7ef8aefc648620": {
     "letter": "D",
@@ -3822,7 +3822,7 @@
   "a4938f6b730a289f": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 3.02
+    "total": 3.01
   },
   "ac94248d1456241e": {
     "letter": "D",
@@ -3907,7 +3907,7 @@
   "ed1c38eccff86553": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.25
+    "total": 13.25
   },
   "ff2c19629bda34d3": {
     "letter": "D",
@@ -3977,7 +3977,7 @@
   "908fd706fd8664de": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.15
+    "total": 11.5
   },
   "0557486ba3191c5f": {
     "letter": "F",
@@ -3987,27 +3987,27 @@
   "2140342e1d85e896": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.4
+    "total": 10.75
   },
   "0e8fa3237d2f03cc": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.4
+    "total": 11.75
   },
   "d094e2eeb0c843cc": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.15
+    "total": 11.5
   },
   "d173a0316ce4f804": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.15
+    "total": 11.5
   },
   "2df11f6d259fefe0": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.65
+    "total": 11.0
   },
   "f9da5c17793f5bb7": {
     "letter": "C",
@@ -4017,7 +4017,7 @@
   "ec62e6d5e4186ebd": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.4
+    "total": 10.75
   },
   "01d47c87a83b2041": {
     "letter": "C",
@@ -4027,7 +4027,7 @@
   "de247c06610b5d1b": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.65
+    "total": 12.0
   },
   "a93efa35f567d100": {
     "letter": "D",
@@ -4295,9 +4295,9 @@
     "total": 2.5
   },
   "fd1fea12cdb7e5f3": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 12.63
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.63
   },
   "56bf25d84f2cc16b": {
     "letter": "B",
@@ -4477,7 +4477,7 @@
   "96e591886441f9ff": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.04
+    "total": 14.54
   },
   "096acb1f272e296d": {
     "letter": "F",
@@ -5432,7 +5432,7 @@
   "dc6ba1e89b1e4e72": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.0
+    "total": 12.5
   },
   "baff4685777e9bd4": {
     "letter": "D",
@@ -5630,9 +5630,9 @@
     "total": 2.5
   },
   "b22ace8302767c85": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.59
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.93
   },
   "71f777c42afc4050": {
     "letter": "D",
@@ -6522,7 +6522,7 @@
   "c7bf791f2743989c": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.78
+    "total": 11.77
   },
   "3811f341abf6a264": {
     "letter": "F",
@@ -6737,7 +6737,7 @@
   "a01df1d2971b96a2": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.69
+    "total": 17.19
   },
   "c9507f6df24d44a3": {
     "letter": "D",
@@ -7452,7 +7452,7 @@
   "5c09698c638462df": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.45
+    "total": 17.79
   },
   "5d77fc4644c5df44": {
     "letter": "D",
@@ -8247,7 +8247,7 @@
   "c6b6d3c02a6eeec3": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.63
+    "total": 13.62
   },
   "a58dd130beadb991": {
     "letter": "B",
@@ -8472,7 +8472,7 @@
   "72b978573a9ba78d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.75
+    "total": 8.74
   },
   "cf7f786f2a00b655": {
     "letter": "D",
@@ -10547,7 +10547,7 @@
   "ecfbbe952df9434b": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.85
+    "total": 13.85
   },
   "b966f9bb55bd7cc9": {
     "letter": "D",
@@ -11705,9 +11705,9 @@
     "total": 8.5
   },
   "e1305a5bc3a513ca": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.48
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.98
   },
   "7606b85d7e612c5e": {
     "letter": "D",
@@ -15715,9 +15715,9 @@
     "total": 8.5
   },
   "2e30a3a9eeabeae9": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.75
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.75
   },
   "8240133626963b82": {
     "letter": "D",
@@ -16022,7 +16022,7 @@
   "9264309d45c5c1cb": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.03
+    "total": 10.02
   },
   "f5ec55f18da11d27": {
     "letter": "F",
@@ -16637,17 +16637,17 @@
   "eb7b98239988c6ab": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 3.12
+    "total": 3.11
   },
   "817800bcf8a39002": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 3.08
+    "total": 3.07
   },
   "bae4f802434a14c3": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 2.92
+    "total": 2.91
   },
   "743c55966a0ef43a": {
     "letter": "F",
@@ -16802,7 +16802,7 @@
   "fd86b250b39ce5a5": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.41
+    "total": 12.4
   },
   "f0d92685b84d2fa7": {
     "letter": "D",
@@ -16867,12 +16867,12 @@
   "6ac0848fd14e1550": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.48
+    "total": 10.47
   },
   "4a58e89f32d62f95": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 3.24
+    "total": 3.23
   },
   "013b10b824d1447e": {
     "letter": "C",
@@ -17007,7 +17007,7 @@
   "02ca03187e6dbd53": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.46
+    "total": 10.45
   },
   "e026191a9338a638": {
     "letter": "C",
@@ -17017,7 +17017,7 @@
   "99aa4ac2f0ca510b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.07
+    "total": 7.9
   },
   "ad097a627089d286": {
     "letter": "D",
@@ -17030,9 +17030,9 @@
     "total": 11.36
   },
   "f0ca44cd13ca6284": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.64
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.64
   },
   "2dafacddd7433490": {
     "letter": "C",
@@ -17052,7 +17052,7 @@
   "7265d17a199fad13": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.58
+    "total": 5.57
   },
   "63052ae397509cd6": {
     "letter": "C",
@@ -17060,9 +17060,9 @@
     "total": 12.71
   },
   "b8928f4757dbdcaf": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.1
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.93
   },
   "2b3dac1ba5d48f88": {
     "letter": "C",
@@ -17137,12 +17137,12 @@
   "0bc75a0d2653f184": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.05
+    "total": 14.55
   },
   "d40af979f524489f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.99
+    "total": 12.98
   },
   "3860cc5e30d749af": {
     "letter": "D",
@@ -17152,7 +17152,7 @@
   "4b8a0b1ce9b88074": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.52
+    "total": 15.52
   },
   "546c5ba9655f6193": {
     "letter": "C",
@@ -17162,7 +17162,7 @@
   "f821a58c6d4c7d1e": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.3
+    "total": 9.29
   },
   "dd971eb68562a3d9": {
     "letter": "C",
@@ -17312,12 +17312,12 @@
   "311daceef87f22bf": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.99
+    "total": 12.15
   },
   "7034b7c1cc85f5c6": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.52
+    "total": 15.51
   },
   "de375899043bd286": {
     "letter": "C",
@@ -17332,7 +17332,7 @@
   "bbeee04158f291ec": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.01
+    "total": 13.0
   },
   "94a7ae3bf8d5265f": {
     "letter": "C",
@@ -17342,7 +17342,7 @@
   "da3d1fe1c1367283": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.64
+    "total": 13.63
   },
   "34d44c41b8ae0a48": {
     "letter": "B",
@@ -17357,7 +17357,7 @@
   "368eb328aba34abc": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.5
+    "total": 17.5
   },
   "aa5dcf9b26695d48": {
     "letter": "C",
@@ -17382,12 +17382,12 @@
   "0f3a59a6c8630964": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.37
+    "total": 10.36
   },
   "d2e3e7461e60aa43": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.0
+    "total": 12.67
   },
   "8e44442cb2cdae12": {
     "letter": "C",
@@ -17427,7 +17427,7 @@
   "373e51f7da143ce1": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.19
+    "total": 12.18
   },
   "bc0621b6f09512ec": {
     "letter": "C",
@@ -17447,7 +17447,7 @@
   "256d4cc38e3991b4": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.16
+    "total": 13.15
   },
   "1307073c6e5999da": {
     "letter": "B",
@@ -17457,7 +17457,7 @@
   "b7170ed398bdba9d": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.07
+    "total": 13.06
   },
   "e5900a3219cc9d4c": {
     "letter": "B",
@@ -17480,9 +17480,9 @@
     "total": 16.81
   },
   "3e0d950ff31b9321": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.0
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.0
   },
   "c153d9612a862025": {
     "letter": "C",
@@ -17602,7 +17602,7 @@
   "a1a58ae3d9785562": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.07
+    "total": 13.06
   },
   "c62891d767e2475f": {
     "letter": "A",
@@ -17647,7 +17647,7 @@
   "f18865b0fe7c5990": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.92
+    "total": 11.91
   },
   "15ff6c948bd14e22": {
     "letter": "B",
@@ -17667,7 +17667,7 @@
   "63864d29dbd19165": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 4.73
+    "total": 4.72
   },
   "5b31eab853585e81": {
     "letter": "C",
@@ -17717,7 +17717,7 @@
   "3f46e6f7f406d351": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.36
+    "total": 14.86
   },
   "357ed380f2351827": {
     "letter": "C",
@@ -17727,7 +17727,7 @@
   "e4c2523c72808145": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.37
+    "total": 11.37
   },
   "496bc400e866df7b": {
     "letter": "C",
@@ -17752,7 +17752,7 @@
   "ea6f6969617ad2a8": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.9
+    "total": 13.89
   },
   "57647481699f3b73": {
     "letter": "B",
@@ -17767,7 +17767,7 @@
   "1222970500d9eed5": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.53
+    "total": 11.52
   },
   "0ef7271829582686": {
     "letter": "D",
@@ -17837,7 +17837,7 @@
   "efa0e024a60ad449": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.48
+    "total": 14.47
   },
   "6a4d10cefb009783": {
     "letter": "D",
@@ -17862,7 +17862,7 @@
   "20854525d66fc840": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.74
+    "total": 17.75
   },
   "3c933a20243e4946": {
     "letter": "D",
@@ -17947,12 +17947,12 @@
   "6e3dd83cddfdd355": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.26
+    "total": 8.25
   },
   "ac61812fb2a5eb12": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.7
+    "total": 11.69
   },
   "a0879bc5cec727a6": {
     "letter": "F",
@@ -17992,7 +17992,7 @@
   "d3cc354dc74ef7a4": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.27
+    "total": 8.26
   },
   "912e1da793040964": {
     "letter": "D",
@@ -18012,7 +18012,7 @@
   "6db12e03c3e16725": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.04
+    "total": 13.03
   },
   "f15cb1adff426942": {
     "letter": "D",
@@ -18062,7 +18062,7 @@
   "62f00832a500daca": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.14
+    "total": 11.13
   },
   "1f9700a5d3c9be75": {
     "letter": "C",
@@ -18097,12 +18097,12 @@
   "8b947cfec75bfded": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.73
+    "total": 9.72
   },
   "a9f7f78da2b156b7": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.63
+    "total": 9.62
   },
   "83c811e9f60e7721": {
     "letter": "F",
@@ -18112,7 +18112,7 @@
   "3384cbc16f3e6e94": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.26
+    "total": 12.25
   },
   "abb85b07757e8d2c": {
     "letter": "F",
@@ -18147,7 +18147,7 @@
   "48c1fcf9e084a96b": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.63
+    "total": 10.62
   },
   "35a3f2a80550b7d9": {
     "letter": "F",
@@ -18192,7 +18192,7 @@
   "d3e2b056b4ae7716": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.15
+    "total": 9.14
   },
   "0c4fd0b400a51703": {
     "letter": "F",
@@ -18287,7 +18287,7 @@
   "c757e2a54a6bc3ac": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.52
+    "total": 10.52
   },
   "41c10f178266c0bf": {
     "letter": "B",
@@ -18632,7 +18632,7 @@
   "95e288fb4af1ef8a": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.19
+    "total": 9.18
   },
   "68d427c1ccf2f189": {
     "letter": "F",
@@ -19117,7 +19117,7 @@
   "a853f1c0dd0b1c2b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.99
+    "total": 9.98
   },
   "5ca9d26325c53197": {
     "letter": "D",
@@ -19162,7 +19162,7 @@
   "cdc4afd59771b5dc": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.19
+    "total": 6.18
   },
   "b1d93400e96edcd4": {
     "letter": "D",
@@ -19347,7 +19347,7 @@
   "18516c5d10da30a7": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.98
+    "total": 5.97
   },
   "41157bc416417e8b": {
     "letter": "C",
@@ -19527,7 +19527,7 @@
   "d00fd767c76dcd8c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.02
+    "total": 7.01
   },
   "108630f1c9283dc4": {
     "letter": "F",
@@ -19542,12 +19542,12 @@
   "c383a4b0b4c9d862": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.19
+    "total": 13.18
   },
   "1456b87b93769d6c": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.91
+    "total": 13.9
   },
   "697e663a15319379": {
     "letter": "B",
@@ -19572,7 +19572,7 @@
   "094d3e1d45133aa4": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.62
+    "total": 5.61
   },
   "5d543fa5367c81f4": {
     "letter": "C",
@@ -19647,7 +19647,7 @@
   "77c16fd6b0dabb7e": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.86
+    "total": 12.85
   },
   "f2f98c9240611526": {
     "letter": "B",
@@ -19727,7 +19727,7 @@
   "2b8d3481675ed6d3": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.96
+    "total": 7.95
   },
   "89783f515c931329": {
     "letter": "C",
@@ -19737,7 +19737,7 @@
   "34876eb0848d1ec5": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.6
+    "total": 11.59
   },
   "0d7e63c674f416b9": {
     "letter": "F",
@@ -19747,7 +19747,7 @@
   "b7d463d7485cbeea": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.05
+    "total": 13.04
   },
   "a7b71967876e8b17": {
     "letter": "D",
@@ -19842,7 +19842,7 @@
   "011da3406452b059": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.3
+    "total": 7.29
   },
   "7871b79e94c0e753": {
     "letter": "C",
@@ -19852,7 +19852,7 @@
   "2a090ec6ef88a7d4": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.76
+    "total": 12.75
   },
   "39daea61b591639d": {
     "letter": "C",
@@ -19885,9 +19885,9 @@
     "total": 5.32
   },
   "609dc73c5ac68c72": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.97
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.97
   },
   "4fb202716a5aaeca": {
     "letter": "D",
@@ -19902,7 +19902,7 @@
   "648676d99b68dfcc": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.2
+    "total": 16.7
   },
   "0b17d466f3668fc5": {
     "letter": "C",
@@ -20017,7 +20017,7 @@
   "871cbeb29b39783c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.4
+    "total": 6.39
   },
   "6c61f9608b15d17e": {
     "letter": "C",
@@ -20042,7 +20042,7 @@
   "b83c6279a41b81fd": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.55
+    "total": 7.54
   },
   "91ec41f3a766f559": {
     "letter": "D",
@@ -20095,14 +20095,14 @@
     "total": 7.88
   },
   "158a67a0c432dd67": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.93
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.93
   },
   "c4f19f4e5843ea59": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.35
+    "total": 12.34
   },
   "8ff1623bb401d064": {
     "letter": "D",
@@ -20122,7 +20122,7 @@
   "976a5b38d41a73d5": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.06
+    "total": 12.05
   },
   "1f729f2b4c2a2a46": {
     "letter": "D",
@@ -20262,7 +20262,7 @@
   "97cd8624e16b0930": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.64
+    "total": 12.63
   },
   "f67b53458191261e": {
     "letter": "B",
@@ -20317,12 +20317,12 @@
   "1ddc6008400e626f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.57
+    "total": 11.56
   },
   "4c77b72c5229d285": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.59
+    "letter": "A",
+    "color": "#10B981",
+    "total": 19.42
   },
   "e7de8a4abd5242f2": {
     "letter": "C",
@@ -20367,7 +20367,7 @@
   "c28b7eecf9f2b912": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.41
+    "total": 11.4
   },
   "bf4616ff2f105e30": {
     "letter": "C",
@@ -20387,12 +20387,12 @@
   "9556811ea782329e": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.61
+    "total": 10.6
   },
   "0e5b1746a2f22e35": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.39
+    "total": 10.89
   },
   "2bd52ffcf4f61f9e": {
     "letter": "C",
@@ -20437,7 +20437,7 @@
   "8022a1f6d62f489c": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.56
+    "total": 11.55
   },
   "06100513b61c181e": {
     "letter": "C",
@@ -20542,7 +20542,7 @@
   "ba6d8c252dbc97a9": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.89
+    "total": 10.88
   },
   "b902b24fd410e8a8": {
     "letter": "C",
@@ -20562,12 +20562,12 @@
   "89809b2d35705a69": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.77
+    "total": 8.76
   },
   "66f4823b98e86466": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.27
+    "total": 9.26
   },
   "bd399957c0dc2b2b": {
     "letter": "D",
@@ -20612,7 +20612,7 @@
   "cccfe81f3a8fecf3": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.54
+    "total": 13.53
   },
   "d8aded3f446f4f2b": {
     "letter": "D",
@@ -20637,7 +20637,7 @@
   "273da21473658718": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.51
+    "total": 8.5
   },
   "7c217aa163114f87": {
     "letter": "D",
@@ -20697,7 +20697,7 @@
   "fee42a9cc126c16f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.18
+    "total": 13.51
   },
   "20dabb1f1599cb43": {
     "letter": "C",
@@ -20757,7 +20757,7 @@
   "88cacd2bee38e713": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.2
+    "total": 10.19
   },
   "3c48a30ec45abee6": {
     "letter": "C",
@@ -20847,7 +20847,7 @@
   "a05f9ff6086760b1": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.66
+    "total": 11.65
   },
   "242c97f76c5d30a6": {
     "letter": "C",
@@ -20862,7 +20862,7 @@
   "cd34cbb3408d62f4": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.12
+    "total": 10.11
   },
   "e8c77cfcc6925e61": {
     "letter": "C",
@@ -20877,7 +20877,7 @@
   "b8ea4a51e0af8fb1": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.77
+    "total": 11.76
   },
   "a0904d645e85367e": {
     "letter": "D",
@@ -20902,7 +20902,7 @@
   "2a2a523810d691fb": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.08
+    "total": 10.07
   },
   "a3d56d7efddfba74": {
     "letter": "D",
@@ -20977,7 +20977,7 @@
   "afc4a079d458abe7": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.11
+    "total": 10.1
   },
   "ecd3970804bed707": {
     "letter": "C",
@@ -21017,12 +21017,12 @@
   "758e650455c06517": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.21
+    "total": 9.2
   },
   "6a7ca1abdbf9bbc0": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.27
+    "total": 8.26
   },
   "83c483b16d885f62": {
     "letter": "D",
@@ -21072,7 +21072,7 @@
   "a2e2475375ceeac5": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.66
+    "total": 9.65
   },
   "bd43fbd61677a78e": {
     "letter": "D",
@@ -21147,7 +21147,7 @@
   "1dc5584cc0bebfb8": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 4.93
+    "total": 4.92
   },
   "d8f55e7bec65f1e4": {
     "letter": "D",
@@ -21192,7 +21192,7 @@
   "2190863faff23a05": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.48
+    "total": 9.47
   },
   "2d18fc781cd55cf0": {
     "letter": "F",
@@ -21237,7 +21237,7 @@
   "6b0761930c5052ce": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 4.58
+    "total": 4.57
   },
   "b4fecb5ca230726c": {
     "letter": "C",
@@ -21267,7 +21267,7 @@
   "cef095ce3ff64ab0": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 4.81
+    "total": 4.8
   },
   "9246f555f29f7b2d": {
     "letter": "F",
@@ -21322,7 +21322,7 @@
   "8a2e0cee56a3b967": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 4.61
+    "total": 4.6
   },
   "7789678b77d5a820": {
     "letter": "D",
@@ -21352,7 +21352,7 @@
   "0476f0be289c6081": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 4.72
+    "total": 4.71
   },
   "a3817e257fdd3287": {
     "letter": "D",
@@ -21647,7 +21647,7 @@
   "a69ffd7c9bc57e29": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.51
+    "total": 9.5
   },
   "86849a6781012939": {
     "letter": "D",
@@ -21907,7 +21907,7 @@
   "8b6e74365d6632f1": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.54
+    "total": 11.53
   },
   "2f2e35a386b58d9e": {
     "letter": "D",
@@ -22042,7 +22042,7 @@
   "022805310da65436": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.36
+    "total": 6.35
   },
   "c8301fb6ae8a5aff": {
     "letter": "F",
@@ -22377,7 +22377,7 @@
   "bcc4d9e7b18e6524": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.13
+    "total": 10.12
   },
   "39bcfc86cf9415d8": {
     "letter": "F",
@@ -22497,7 +22497,7 @@
   "0df1e50f5bfa9485": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.77
+    "total": 12.76
   },
   "53aa257c403e6390": {
     "letter": "D",
@@ -22607,7 +22607,7 @@
   "30832770b4abeec5": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.5
+    "total": 17.5
   },
   "009d3e08cff181a3": {
     "letter": "D",
@@ -22647,7 +22647,7 @@
   "41d985027045f215": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.06
+    "total": 10.05
   },
   "f20691219e400976": {
     "letter": "D",
@@ -22697,7 +22697,7 @@
   "8eba30de22249d90": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.91
+    "total": 10.9
   },
   "0bed23e1a36fbee2": {
     "letter": "D",
@@ -22757,7 +22757,7 @@
   "b902a4c51fc3f956": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.68
+    "total": 11.67
   },
   "406596a5521e1c42": {
     "letter": "F",
@@ -22967,7 +22967,7 @@
   "c62636ef08d55c41": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 4.65
+    "total": 4.64
   },
   "5d614622952f03f0": {
     "letter": "D",
@@ -23042,7 +23042,7 @@
   "5e16c69aa2ea5377": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.42
+    "total": 10.41
   },
   "cc4bb353bc930e54": {
     "letter": "D",
@@ -23377,7 +23377,7 @@
   "10976f20ca33ed13": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.58
+    "total": 11.57
   },
   "96094a035a8bdbe6": {
     "letter": "D",
@@ -23427,7 +23427,7 @@
   "03cadca3dc36f1ad": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.83
+    "total": 12.82
   },
   "c226029df17554d1": {
     "letter": "C",
@@ -23722,7 +23722,7 @@
   "71a1f7ed1172408d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.31
+    "total": 16.81
   },
   "89a43ff113ab5980": {
     "letter": "D",
@@ -24087,7 +24087,7 @@
   "1e9bd03ff648ebf6": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.65
+    "total": 8.65
   },
   "f755e35d1003984d": {
     "letter": "F",
@@ -24110,9 +24110,9 @@
     "total": 2.5
   },
   "131649cd6bb5e603": {
-    "letter": "F",
-    "color": "#6B7280",
-    "total": 5.75
+    "letter": "D",
+    "color": "#F97316",
+    "total": 6.25
   },
   "6d184ad1b649165c": {
     "letter": "F",
@@ -24347,7 +24347,7 @@
   "120836ac6ef03984": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.5
+    "total": 17.5
   },
   "fc9fd402a00bedfd": {
     "letter": "F",
@@ -24452,7 +24452,7 @@
   "1531f6a47bd6a104": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.0
+    "total": 16.33
   },
   "dc3e4dbff1cdacbc": {
     "letter": "F",
@@ -24852,7 +24852,7 @@
   "096d97eaa79ca684": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.9
+    "total": 13.4
   },
   "eb95cfb91d7fc5f4": {
     "letter": "F",
@@ -25082,7 +25082,7 @@
   "01e93fe722bb61ba": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.0
+    "total": 12.5
   },
   "bd274efff9e0dae3": {
     "letter": "F",
@@ -25162,7 +25162,7 @@
   "5138628546d6499f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.18
+    "total": 10.68
   },
   "9b9301419ef3d0db": {
     "letter": "F",
@@ -25502,7 +25502,7 @@
   "e027e93290ffe3f7": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.0
+    "total": 12.5
   },
   "ac5981ee4e4bc569": {
     "letter": "F",
@@ -25542,7 +25542,7 @@
   "573a0ae3732edcb6": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.93
+    "total": 12.43
   },
   "c34d08e46bdf6d5a": {
     "letter": "F",
@@ -25602,7 +25602,7 @@
   "6bc0433c8dba8d76": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.0
+    "total": 12.83
   },
   "eaa56859dd702448": {
     "letter": "F",
@@ -25742,7 +25742,7 @@
   "77b77b47ec13a91e": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.07
+    "total": 17.57
   },
   "ff1cf39f01b9e9db": {
     "letter": "F",
@@ -25947,7 +25947,7 @@
   "e827150767767230": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.27
+    "total": 9.26
   },
   "91411e77ceb101a6": {
     "letter": "D",
@@ -26197,7 +26197,7 @@
   "f5c653cb29d211ef": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.41
+    "total": 5.4
   },
   "ac97ddc2eab64a28": {
     "letter": "D",
@@ -26497,7 +26497,7 @@
   "0dc64b768786212b": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.86
+    "total": 11.85
   },
   "effb6d828e73430a": {
     "letter": "F",
@@ -26857,7 +26857,7 @@
   "bed84788c258bc71": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 3.78
+    "total": 3.77
   },
   "5bbf45cb18eca752": {
     "letter": "D",
@@ -27282,7 +27282,7 @@
   "38e0d4a1624661ac": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.93
+    "total": 11.92
   },
   "d41649a1583c996f": {
     "letter": "D",
@@ -27347,12 +27347,12 @@
   "ae93cbfccbd14c83": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.59
+    "total": 13.58
   },
   "90bc95baab3a3691": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.27
+    "total": 6.26
   },
   "e6f70e5e65bd7a9b": {
     "letter": "F",
@@ -27602,7 +27602,7 @@
   "8279d73b08d1cfb2": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.98
+    "total": 14.97
   },
   "4c79850b311c997a": {
     "letter": "D",
@@ -27647,12 +27647,12 @@
   "464079d5d6808ada": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.66
+    "total": 10.65
   },
   "bdc5979244c2c0a2": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.2
+    "total": 13.19
   },
   "872ba47654b2a13a": {
     "letter": "F",
@@ -27907,7 +27907,7 @@
   "e5a0758e811ea0bf": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.93
+    "total": 9.92
   },
   "32b96d5d7a4b97a7": {
     "letter": "F",
@@ -28067,7 +28067,7 @@
   "86550b1789aeac34": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.43
+    "total": 9.42
   },
   "7f454aa2af6814c1": {
     "letter": "F",
@@ -28552,7 +28552,7 @@
   "d2a0363c2863463b": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 4.78
+    "total": 4.77
   },
   "fae3094c20400539": {
     "letter": "D",
@@ -28642,7 +28642,7 @@
   "322f3f52600571cc": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.96
+    "total": 8.95
   },
   "965a87a51d321399": {
     "letter": "D",
@@ -28682,7 +28682,7 @@
   "4453de4df368b5e0": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.14
+    "total": 13.13
   },
   "44f7179e37e675cb": {
     "letter": "F",
@@ -28817,7 +28817,7 @@
   "8a4b958202f9f1b5": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.51
+    "total": 6.5
   },
   "04667c6e9e343405": {
     "letter": "D",
@@ -28997,7 +28997,7 @@
   "5f25a70dc34294fe": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.5
+    "total": 9.49
   },
   "3177d013231a10f9": {
     "letter": "F",
@@ -29090,9 +29090,9 @@
     "total": 10.42
   },
   "09b3c3d0bc34ccfc": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.57
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.4
   },
   "8c4f3fbb39d7b3f6": {
     "letter": "F",
@@ -29402,7 +29402,7 @@
   "557e86cb2f5b2085": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.99
+    "total": 6.98
   },
   "e238659896cf6cd7": {
     "letter": "D",
@@ -29472,7 +29472,7 @@
   "f238407b2eb08c2d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.43
+    "total": 16.43
   },
   "15b8e21561a0623e": {
     "letter": "C",
@@ -30342,7 +30342,7 @@
   "023f202006e23c38": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.84
+    "total": 17.34
   },
   "a2d43d30db698338": {
     "letter": "D",
@@ -30502,7 +30502,7 @@
   "292eff3e1821cb03": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.12
+    "total": 16.12
   },
   "11a6ebf3e0a4bede": {
     "letter": "C",
@@ -31177,7 +31177,7 @@
   "253ff49e60c10e0c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.87
+    "total": 9.86
   },
   "530b14dfe1af948e": {
     "letter": "F",
@@ -31207,7 +31207,7 @@
   "d1e1b610aeb21502": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.86
+    "total": 9.85
   },
   "e5b5676b29be4550": {
     "letter": "D",
@@ -31222,7 +31222,7 @@
   "1b813bb8e81c4391": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.44
+    "total": 10.45
   },
   "a8d9f5560dbdd5e1": {
     "letter": "F",
@@ -31292,7 +31292,7 @@
   "4fbceaaca13dad54": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 3.11
+    "total": 3.1
   },
   "de89b24fa6007318": {
     "letter": "F",
@@ -31300,8 +31300,8 @@
     "total": 2.5
   },
   "a396b977020e1c01": {
-    "letter": "C",
-    "color": "#F59E0B",
+    "letter": "D",
+    "color": "#F97316",
     "total": 10.0
   },
   "594a0d254d9e9147": {
@@ -31532,7 +31532,7 @@
   "989191e947155729": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.09
+    "total": 12.08
   },
   "3a5cc72b86733977": {
     "letter": "D",
@@ -31642,7 +31642,7 @@
   "dcbea9e0aea163f5": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.56
+    "total": 13.55
   },
   "83b6a9ddabaaeca4": {
     "letter": "F",
@@ -31982,7 +31982,7 @@
   "0044b44353d19e5e": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.54
+    "total": 9.53
   },
   "79786fdab8ec942f": {
     "letter": "F",
@@ -32005,14 +32005,14 @@
     "total": 2.5
   },
   "9b73bc143b7b9c7c": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.0
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.83
   },
   "871d4b7b3a01a9a7": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.0
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.5
   },
   "c719c4aed8b920f2": {
     "letter": "D",
@@ -32057,7 +32057,7 @@
   "fe8839892a95aa95": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.54
+    "total": 10.53
   },
   "24dda5bf476b7b91": {
     "letter": "D",
@@ -32197,7 +32197,7 @@
   "dccc1a3f405bccf2": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.78
+    "total": 16.78
   },
   "987c48db58379cce": {
     "letter": "D",
@@ -32217,7 +32217,7 @@
   "c0b8f85bd188434a": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.68
+    "total": 16.68
   },
   "92cf421033edbcaf": {
     "letter": "F",
@@ -32772,7 +32772,7 @@
   "e03f3298369e0b5f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.73
+    "total": 12.72
   },
   "3e541639936bfc0c": {
     "letter": "D",
@@ -33112,7 +33112,7 @@
   "30bd675377ab35ed": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.61
+    "total": 11.6
   },
   "84bbad7bed5533af": {
     "letter": "D",
@@ -33177,7 +33177,7 @@
   "600ae879f9530ef7": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.48
+    "total": 14.47
   },
   "6532d4d82e3cf954": {
     "letter": "D",
@@ -33392,7 +33392,7 @@
   "deccef79b6cf5498": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.95
+    "total": 17.79
   },
   "164abb1b4e2af34d": {
     "letter": "C",
@@ -33447,7 +33447,7 @@
   "9f57747098481e65": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.95
+    "total": 5.94
   },
   "9ff54913e2cc1e18": {
     "letter": "C",
@@ -33802,12 +33802,12 @@
   "f41acded929e0a4e": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.89
+    "total": 7.88
   },
   "53805da9eb7e45c0": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.54
+    "total": 6.53
   },
   "8e2f8f6bb34325ae": {
     "letter": "F",
@@ -34082,12 +34082,12 @@
   "2ca4b71b7448077e": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 5.83
   },
   "d8ba749205cdbd6e": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.9
+    "total": 10.89
   },
   "60d93fdf1bd2293f": {
     "letter": "F",
@@ -34447,7 +34447,7 @@
   "da4e134bdfe895aa": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.36
+    "total": 17.86
   },
   "a1568172ea311982": {
     "letter": "F",
@@ -34457,7 +34457,7 @@
   "d13ff9fa6636b5ca": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.86
+    "total": 16.69
   },
   "74d3631835537143": {
     "letter": "D",
@@ -34502,7 +34502,7 @@
   "38e4e35bbf399449": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.14
+    "total": 15.64
   },
   "50d2cd078e3ab934": {
     "letter": "F",
@@ -35202,7 +35202,7 @@
   "d31250dd97c08f8d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.73
+    "total": 16.07
   },
   "4644ef8183e0b510": {
     "letter": "C",
@@ -35342,7 +35342,7 @@
   "b5086d49ac5c9e3b": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.67
+    "total": 5.66
   },
   "8a20400805be37b2": {
     "letter": "D",
@@ -35467,7 +35467,7 @@
   "fc0be11442950311": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.68
+    "total": 13.67
   },
   "1564c9562d563848": {
     "letter": "D",
@@ -35532,7 +35532,7 @@
   "a037407e40db5e99": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.91
+    "total": 10.9
   },
   "aba564dafc60e40f": {
     "letter": "C",
@@ -36847,7 +36847,7 @@
   "84ae66dadd58d80a": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.16
+    "total": 14.99
   },
   "54b18343d80586ea": {
     "letter": "F",
@@ -36957,7 +36957,7 @@
   "62e318b2657bd009": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.99
+    "total": 17.49
   },
   "9238671e6f895def": {
     "letter": "D",
@@ -36982,7 +36982,7 @@
   "2cbee2a049997084": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 3.97
+    "total": 3.96
   },
   "5c83feeefc71652e": {
     "letter": "F",
@@ -37547,17 +37547,17 @@
   "bcd488e4eca33476": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.56
+    "total": 10.55
   },
   "b4d497090ab22670": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.5
+    "total": 8.5
   },
   "b42b7d94e334b6e3": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.5
+    "total": 8.5
   },
   "e0d0be35ff610206": {
     "letter": "D",
@@ -38687,7 +38687,7 @@
   "35b6357ade1f52eb": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.88
+    "total": 12.87
   },
   "5b6eb463ec7a4c6e": {
     "letter": "D",
@@ -39327,7 +39327,7 @@
   "d39d0dd695c79e2b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.58
+    "total": 8.57
   },
   "16833360ffa26fe8": {
     "letter": "D",
@@ -39652,7 +39652,7 @@
   "02dce4770374e28d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.4
+    "total": 14.9
   },
   "234c9cb1e4289f3d": {
     "letter": "D",
@@ -39965,9 +39965,9 @@
     "total": 3.5
   },
   "a0803e1ba58bb815": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.18
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.18
   },
   "57cc7ec2f887ad58": {
     "letter": "F",
@@ -40062,12 +40062,12 @@
   "efae57c0e79ecfaa": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.49
+    "total": 12.48
   },
   "df05e9d57d7293f8": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.33
+    "total": 13.32
   },
   "ee3e175065156246": {
     "letter": "F",
@@ -40222,7 +40222,7 @@
   "1a8a5ee697cfb6e6": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.56
+    "total": 11.55
   },
   "42d4e715568d49b4": {
     "letter": "D",
@@ -40262,7 +40262,7 @@
   "f46301825121bdc2": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.0
+    "total": 11.99
   },
   "818ea6527b546890": {
     "letter": "C",
@@ -40392,7 +40392,7 @@
   "f4c0fecca7691dba": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.89
+    "total": 11.88
   },
   "9153b066400974fd": {
     "letter": "D",
@@ -40402,7 +40402,7 @@
   "c44b14c2d93b0598": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.86
+    "total": 9.96
   },
   "820db0624450e9b0": {
     "letter": "C",
@@ -40937,7 +40937,7 @@
   "1465470ed265bdc5": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.77
+    "total": 12.76
   },
   "9c4bd65d7ef5231c": {
     "letter": "D",
@@ -40972,7 +40972,7 @@
   "f03228caa9309ad9": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.84
+    "total": 15.67
   },
   "55b97389b2bce591": {
     "letter": "F",
@@ -41172,7 +41172,7 @@
   "9335f241588a0527": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.5
+    "total": 17.5
   },
   "66b4cfd0fd21d694": {
     "letter": "D",
@@ -41187,7 +41187,7 @@
   "20dc5f0c4e7056db": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.67
+    "total": 13.66
   },
   "7181adb674902863": {
     "letter": "D",
@@ -41410,9 +41410,9 @@
     "total": 9.5
   },
   "d22f017946792cff": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.35
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.19
   },
   "eb51a8108702beb1": {
     "letter": "D",
@@ -41452,7 +41452,7 @@
   "9c2b7929cd133b5d": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.93
+    "total": 13.92
   },
   "e5b83bbbfa38d8d2": {
     "letter": "D",
@@ -41607,7 +41607,7 @@
   "79ed63fa7dca815b": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.81
+    "total": 17.82
   },
   "a4b5cc375f532564": {
     "letter": "F",
@@ -41827,7 +41827,7 @@
   "e50e085bf61a4a32": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.99
+    "total": 12.98
   },
   "3aa8ca168de40f87": {
     "letter": "D",
@@ -41902,7 +41902,7 @@
   "200abc91f5600d8c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.46
+    "total": 9.3
   },
   "2d7f546e9f36495a": {
     "letter": "D",
@@ -42257,7 +42257,7 @@
   "97d9bc51f3e6645a": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.51
+    "total": 6.5
   },
   "d887e7f07fa0f1e2": {
     "letter": "D",
@@ -42952,7 +42952,7 @@
   "28f80d38db5a4bad": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.6
+    "total": 11.59
   },
   "542a3905d6da76a9": {
     "letter": "D",
@@ -43487,7 +43487,7 @@
   "1d3c003154267f2d": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.47
+    "total": 13.46
   },
   "0433817d31474561": {
     "letter": "D",
@@ -43567,7 +43567,7 @@
   "5468fee7651a49cf": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.75
+    "total": 12.74
   },
   "f7d38806c9f73c8a": {
     "letter": "F",
@@ -43632,7 +43632,7 @@
   "4c27dae0505dd600": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.27
+    "total": 13.26
   },
   "69c388571e12d64c": {
     "letter": "F",
@@ -43790,9 +43790,9 @@
     "total": 11.38
   },
   "c2dbf83c0b59164c": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.72
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.22
   },
   "d8bb4bf72571c558": {
     "letter": "D",
@@ -43992,7 +43992,7 @@
   "1b63ec93537cdef4": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.31
+    "total": 14.3
   },
   "4cd6d413efa4b3a4": {
     "letter": "D",
@@ -44007,7 +44007,7 @@
   "2abf634a10354692": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.97
+    "total": 14.96
   },
   "87a20c38b4e08901": {
     "letter": "F",
@@ -44127,12 +44127,12 @@
   "0eadbe4280229ec4": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.73
+    "total": 16.23
   },
   "bb5bbb2988cdc3fb": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.76
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.09
   },
   "40fe564775cc4b5d": {
     "letter": "D",
@@ -44217,7 +44217,7 @@
   "78cc9224bf6be994": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.0
+    "total": 17.0
   },
   "a27b64ed294498c9": {
     "letter": "D",
@@ -44472,7 +44472,7 @@
   "c0fcaa0d612fddb8": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.43
+    "total": 5.42
   },
   "75f1ca2002ee283f": {
     "letter": "F",
@@ -45465,9 +45465,9 @@
     "total": 9.5
   },
   "65cb6298fda013ac": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.43
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.6
   },
   "272663638cded4e7": {
     "letter": "D",
@@ -45622,7 +45622,7 @@
   "27a9c355cd61b22c": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.68
+    "total": 15.18
   },
   "1df0bdc6bc27a523": {
     "letter": "F",
@@ -45852,7 +45852,7 @@
   "76d3dda4b4a826fe": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.92
+    "total": 6.91
   },
   "a444c44658ee953c": {
     "letter": "D",
@@ -45892,7 +45892,7 @@
   "1ca2092c71a79aef": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.84
+    "total": 12.83
   },
   "5aee392c7dd2d612": {
     "letter": "C",
@@ -45902,7 +45902,7 @@
   "317af0359c463c60": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.54
+    "total": 12.53
   },
   "685a8dae9d3048fc": {
     "letter": "F",
@@ -46117,7 +46117,7 @@
   "ac62205cea26c9b0": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.83
+    "total": 12.82
   },
   "f63e4b61e6b6d64f": {
     "letter": "D",
@@ -46175,9 +46175,9 @@
     "total": 3.5
   },
   "fbae151553eadb79": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.52
+    "letter": "A",
+    "color": "#10B981",
+    "total": 19.36
   },
   "6781965a38eeaedd": {
     "letter": "B",
@@ -46362,7 +46362,7 @@
   "81efbde73313ea90": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.44
+    "total": 11.43
   },
   "a38bb28fed926af6": {
     "letter": "C",
@@ -46592,7 +46592,7 @@
   "c1b86c0a13d4abaf": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.51
+    "total": 12.5
   },
   "c18358b40112c43b": {
     "letter": "F",
@@ -46697,7 +46697,7 @@
   "7ec36816157abab2": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.38
+    "total": 17.38
   },
   "a459d5bbfdab051c": {
     "letter": "F",
@@ -46897,7 +46897,7 @@
   "ad1ceffef398c97a": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.86
+    "total": 6.85
   },
   "dff37906220c9313": {
     "letter": "C",
@@ -47032,7 +47032,7 @@
   "6ae34ac273894247": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.14
+    "total": 10.14
   },
   "873786a5cd991f47": {
     "letter": "F",
@@ -48410,9 +48410,9 @@
     "total": 3.5
   },
   "710ba6fbfd110216": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 12.98
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.48
   },
   "e2291a7e19ec1289": {
     "letter": "F",
@@ -49102,7 +49102,7 @@
   "9cc78445c717fe09": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.09
+    "total": 13.08
   },
   "3ff49a431fc20028": {
     "letter": "C",
@@ -49267,7 +49267,7 @@
   "f643ae9a2de406f8": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.23
+    "total": 11.22
   },
   "7ac755c9e0bdd869": {
     "letter": "D",
@@ -50180,9 +50180,9 @@
     "total": 3.5
   },
   "34d123880b93397c": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.36
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.36
   },
   "c463fb77081948a1": {
     "letter": "D",
@@ -50280,9 +50280,9 @@
     "total": 3.5
   },
   "671c4a1f853871de": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.58
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.58
   },
   "780045a2e7408b5e": {
     "letter": "D",
@@ -50687,7 +50687,7 @@
   "e41851acda5b80d0": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.35
+    "total": 12.34
   },
   "dde2d463d9dc31a3": {
     "letter": "F",
@@ -50932,7 +50932,7 @@
   "e7b6a5bb0fb40b2b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.94
+    "total": 8.93
   },
   "1cfdf33912dfbd88": {
     "letter": "F",
@@ -51017,7 +51017,7 @@
   "9da848dd8b4ebccc": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.64
+    "total": 8.64
   },
   "2ef1ac754c061c25": {
     "letter": "D",
@@ -51777,7 +51777,7 @@
   "77c6518b65511cdc": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.43
+    "total": 13.43
   },
   "6f219dd19b6248f2": {
     "letter": "D",
@@ -51862,7 +51862,7 @@
   "a775a41b6e4e9181": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.05
+    "total": 17.39
   },
   "4de1375f55e91e1d": {
     "letter": "D",
@@ -52080,9 +52080,9 @@
     "total": 3.5
   },
   "c43d4dc309825fba": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.39
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.39
   },
   "94230d1711751fdb": {
     "letter": "C",
@@ -52127,7 +52127,7 @@
   "2382a3bd5d04f397": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.58
+    "total": 13.57
   },
   "5af0617576dd6032": {
     "letter": "D",
@@ -52187,7 +52187,7 @@
   "02d9f99e905de9ac": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.03
+    "total": 12.02
   },
   "28fc5eecb90460df": {
     "letter": "F",
@@ -52352,7 +52352,7 @@
   "2f745032353bf5b8": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.78
+    "total": 6.77
   },
   "7edf4cae416c0f4f": {
     "letter": "F",
@@ -52532,7 +52532,7 @@
   "f5563359462183d2": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.47
+    "total": 14.46
   },
   "848aae3944772d6d": {
     "letter": "C",
@@ -53252,7 +53252,7 @@
   "7bbb73f247adc9ba": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.22
+    "total": 17.72
   },
   "29cc67f6e2ffa65b": {
     "letter": "B",
@@ -53492,7 +53492,7 @@
   "b5ec63d19c559736": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.49
+    "total": 8.48
   },
   "d13e75be370435ff": {
     "letter": "D",
@@ -53527,7 +53527,7 @@
   "d80373963012061f": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.53
+    "total": 6.52
   },
   "89ff7ed59e8d7458": {
     "letter": "D",
@@ -53712,7 +53712,7 @@
   "321f96d5433867ca": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.44
+    "total": 13.43
   },
   "b38fbb467e1a6ce2": {
     "letter": "D",
@@ -53722,7 +53722,7 @@
   "a7f5940b6be2be0c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.16
+    "total": 7.15
   },
   "865fb5ec3fe9dbdb": {
     "letter": "C",
@@ -54277,7 +54277,7 @@
   "fd6bbe92f5ab62c2": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.16
+    "total": 7.15
   },
   "c4a7f94317135830": {
     "letter": "D",
@@ -54315,9 +54315,9 @@
     "total": 9.5
   },
   "3fcf0a0f3fe53934": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 12.75
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.58
   },
   "ce34a5dfde207337": {
     "letter": "F",
@@ -54327,7 +54327,7 @@
   "cc33113146bd87f2": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.47
+    "total": 11.46
   },
   "1e07d3c1126f4827": {
     "letter": "C",
@@ -54360,9 +54360,9 @@
     "total": 9.5
   },
   "25ef2571f1139ec6": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 6.33
+    "letter": "F",
+    "color": "#6B7280",
+    "total": 5.32
   },
   "013bddc92e2b69e3": {
     "letter": "F",
@@ -54537,7 +54537,7 @@
   "9062c2df31b906cd": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.0
+    "total": 17.5
   },
   "50909af728f8c7ed": {
     "letter": "D",
@@ -54807,7 +54807,7 @@
   "0ece294f53825eed": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.1
+    "total": 12.09
   },
   "e7c96026518ea33a": {
     "letter": "D",
@@ -54865,8 +54865,8 @@
     "total": 9.5
   },
   "47bbf8b7592b4d44": {
-    "letter": "B",
-    "color": "#3B82F6",
+    "letter": "C",
+    "color": "#F59E0B",
     "total": 14.0
   },
   "3422b3bef9654573": {
@@ -55077,7 +55077,7 @@
   "8de477b1d37fd0e5": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.25
+    "total": 14.24
   },
   "334902029527225d": {
     "letter": "F",
@@ -55402,7 +55402,7 @@
   "7942027659c592b4": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.28
+    "total": 13.27
   },
   "9cfc1b583537b6d2": {
     "letter": "D",
@@ -55672,7 +55672,7 @@
   "870cbdfdd7f7f387": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.42
+    "total": 8.41
   },
   "f3bab1daf57b6076": {
     "letter": "D",
@@ -56217,7 +56217,7 @@
   "2d1986974a78fc13": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.75
+    "total": 12.92
   },
   "9946d73517130c7f": {
     "letter": "D",
@@ -57052,7 +57052,7 @@
   "70a928a9fea505af": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.56
+    "total": 17.73
   },
   "fa6d8b6772aaf99b": {
     "letter": "D",
@@ -57325,9 +57325,9 @@
     "total": 3.5
   },
   "7ee877929909ac4f": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.44
+    "letter": "A",
+    "color": "#10B981",
+    "total": 19.44
   },
   "7b4b4ab9c4b92005": {
     "letter": "F",
@@ -57417,7 +57417,7 @@
   "06068be2f55a0e7f": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.48
+    "total": 14.47
   },
   "85ecc3dc5505d5e6": {
     "letter": "D",
@@ -57722,7 +57722,7 @@
   "b7001205d58c7c5f": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.37
+    "total": 16.87
   },
   "149ed36c1de72cb3": {
     "letter": "D",
@@ -58192,7 +58192,7 @@
   "27d6d9ac298965e0": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.26
+    "total": 13.25
   },
   "696018fe63a99d7f": {
     "letter": "D",
@@ -59512,7 +59512,7 @@
   "6868995f513b5a56": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.63
+    "total": 6.62
   },
   "c251eb89007b92fd": {
     "letter": "D",
@@ -59847,12 +59847,12 @@
   "b69b8a41efbd764d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 8.4
   },
   "c2e761281b4be063": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.66
+    "total": 11.65
   },
   "0f45e2b80705b247": {
     "letter": "D",
@@ -59877,7 +59877,7 @@
   "18a9a5506d97d319": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.35
+    "total": 17.85
   },
   "dd1434b50b417f10": {
     "letter": "F",
@@ -62797,7 +62797,7 @@
   "c25460eee4e56a50": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.14
+    "total": 8.13
   },
   "75080dffde7d73f4": {
     "letter": "D",
@@ -62867,7 +62867,7 @@
   "e9dcf4c11b90842f": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.07
+    "total": 7.07
   },
   "e02f19714dc2e0d8": {
     "letter": "D",
@@ -63215,19 +63215,19 @@
     "total": 6.91
   },
   "698be04497804f67": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 10.5
+    "letter": "D",
+    "color": "#F97316",
+    "total": 9.5
   },
   "e8198f95bc5e12a5": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 10.5
+    "letter": "D",
+    "color": "#F97316",
+    "total": 9.5
   },
   "03b6fc2c7005ffe7": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 10.5
+    "letter": "D",
+    "color": "#F97316",
+    "total": 9.5
   },
   "5d490771f4242178": {
     "letter": "C",
@@ -65162,7 +65162,7 @@
   "10fe1d236b895534": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.97
+    "total": 17.97
   },
   "4922e47d1c1b92f4": {
     "letter": "F",
@@ -65752,7 +65752,7 @@
   "80f7a5edff367d9d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.54
+    "total": 14.53
   },
   "14bae04003211636": {
     "letter": "C",
@@ -65812,7 +65812,7 @@
   "d562e75f1ea793d4": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.16
+    "total": 13.17
   },
   "a16231e5cd913871": {
     "letter": "F",
@@ -65887,7 +65887,7 @@
   "e5b60647b21be3ff": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.42
+    "total": 13.41
   },
   "e73c9806b39e00d4": {
     "letter": "F",
@@ -66012,7 +66012,7 @@
   "bedd0e9fd160ded4": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.45
+    "total": 14.44
   },
   "315ee616beb2b20c": {
     "letter": "C",
@@ -66657,7 +66657,7 @@
   "5563f07d4ce96a3e": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.79
+    "total": 17.3
   },
   "d44c5bfea061ab2e": {
     "letter": "C",
@@ -67247,7 +67247,7 @@
   "abf6346ffc2bfa90": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.37
+    "total": 14.36
   },
   "d4e4e0915c2449ed": {
     "letter": "A",
@@ -67337,7 +67337,7 @@
   "1f16eda6301acf96": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.14
+    "total": 13.13
   },
   "61d60d75d9b74103": {
     "letter": "C",
@@ -67430,9 +67430,9 @@
     "total": 10.5
   },
   "27e5a7c260785d91": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.8
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.3
   },
   "f1a45890326cfb2e": {
     "letter": "D",
@@ -67510,9 +67510,9 @@
     "total": 8.82
   },
   "0c1f869c2a450b85": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.0
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.0
   },
   "3f77ed38935ee632": {
     "letter": "B",
@@ -67627,7 +67627,7 @@
   "069b3ca69cea3e8d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.34
+    "total": 14.33
   },
   "ff579c7f267b81e7": {
     "letter": "B",
@@ -67642,7 +67642,7 @@
   "8070d1b02a574ecf": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.87
+    "total": 13.86
   },
   "69d278ac94eb436d": {
     "letter": "C",
@@ -67677,7 +67677,7 @@
   "580e000f3b08ee80": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.92
+    "total": 7.91
   },
   "44cc12ac27a74ebc": {
     "letter": "C",
@@ -68012,7 +68012,7 @@
   "d0770c9d410e6d95": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.79
+    "total": 13.78
   },
   "3b6fd91fb7bcaaa2": {
     "letter": "B",
@@ -68112,12 +68112,12 @@
   "7926d286d2023cbe": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.83
+    "total": 12.83
   },
   "91256139ee17d855": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.91
+    "total": 12.91
   },
   "21783c633cfba5c5": {
     "letter": "F",
@@ -68152,7 +68152,7 @@
   "0572a29b45a233c4": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.42
+    "total": 13.41
   },
   "66cb8b7526fc1421": {
     "letter": "D",
@@ -68302,7 +68302,7 @@
   "a37b07b61cabf044": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.66
+    "total": 13.65
   },
   "31d54295d1d0de80": {
     "letter": "A",
@@ -68310,9 +68310,9 @@
     "total": 18.42
   },
   "855952badf0c790b": {
-    "letter": "A",
-    "color": "#10B981",
-    "total": 18.1
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 17.6
   },
   "9bc131a74845b71b": {
     "letter": "F",
@@ -68752,7 +68752,7 @@
   "dab092862c7836f3": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.75
+    "total": 13.92
   },
   "5be0a58134988331": {
     "letter": "F",
@@ -69267,7 +69267,7 @@
   "4f7b2bbb8da98c89": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.74
+    "total": 12.91
   },
   "3fc2cfaddca65a04": {
     "letter": "F",
@@ -69287,7 +69287,7 @@
   "f6e07d14a0667aa4": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.65
+    "total": 17.15
   },
   "601602a604623406": {
     "letter": "A",
@@ -69362,7 +69362,7 @@
   "53f38b9a44de2980": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.61
+    "total": 14.6
   },
   "b635f967ad02bcba": {
     "letter": "F",
@@ -69502,7 +69502,7 @@
   "303a397fc7e6b542": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.16
+    "total": 14.17
   },
   "62798cbc3665080e": {
     "letter": "F",
@@ -69512,7 +69512,7 @@
   "fc69bc0ece6f0ecd": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.97
+    "total": 6.96
   },
   "03ee96e794d88f27": {
     "letter": "C",
@@ -69687,7 +69687,7 @@
   "741c1858d24ba132": {
     "letter": "A",
     "color": "#10B981",
-    "total": 19.0
+    "total": 18.0
   },
   "cb5ad01a4601beea": {
     "letter": "F",
@@ -69902,7 +69902,7 @@
   "cc3db4e9c456b556": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.95
+    "total": 12.94
   },
   "67101dbcde5262c2": {
     "letter": "B",
@@ -70310,9 +70310,9 @@
     "total": 4.5
   },
   "e45cbc91eaa41c6a": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.33
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.5
   },
   "7c0cfdeda59810bf": {
     "letter": "F",
@@ -72862,7 +72862,7 @@
   "ab61c973cf6d36de": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.99
+    "total": 17.0
   },
   "79fa6d37f5d606b3": {
     "letter": "C",
@@ -72932,7 +72932,7 @@
   "beaf2b8affd38277": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.22
+    "total": 14.21
   },
   "88ebcb442fa087d7": {
     "letter": "C",
@@ -72947,7 +72947,7 @@
   "a4670bba8a3cf8ca": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.71
+    "total": 13.7
   },
   "e3c6e645661e8514": {
     "letter": "C",
@@ -72957,17 +72957,17 @@
   "c90bf0da0a966601": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.13
+    "total": 12.12
   },
   "615a2a3995f53120": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.59
+    "total": 13.58
   },
   "e677468dd67fa9ad": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.37
+    "total": 10.87
   },
   "b90ca99f76ed2a45": {
     "letter": "C",
@@ -73017,7 +73017,7 @@
   "6e619acc17cd4586": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.67
+    "total": 12.66
   },
   "60181ef30db6024b": {
     "letter": "F",
@@ -73085,24 +73085,24 @@
     "total": 14.81
   },
   "c12cde44c23f185d": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.39
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.73
   },
   "32c8079c65fa4aba": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.82
+    "total": 12.81
   },
   "ae495a67150cbf93": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.38
+    "total": 16.39
   },
   "82b34df26eb6d718": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.81
+    "total": 14.8
   },
   "8240ba4f8c2077ed": {
     "letter": "C",
@@ -73122,7 +73122,7 @@
   "a1475b5b5afe63b7": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.83
+    "total": 12.82
   },
   "678a320afc7064a6": {
     "letter": "B",
@@ -73312,7 +73312,7 @@
   "f904705a144f98a9": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.2
+    "total": 17.7
   },
   "6d5cea4247550a26": {
     "letter": "D",
@@ -73362,7 +73362,7 @@
   "c08a6e5ac95a091b": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.14
+    "total": 16.64
   },
   "fe5d8178c410c440": {
     "letter": "B",
@@ -73607,7 +73607,7 @@
   "2edaaec9c02fac42": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.84
+    "total": 12.83
   },
   "31ce8057f74ede8a": {
     "letter": "A",
@@ -73737,12 +73737,12 @@
   "efa0938a39732ebe": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.12
+    "total": 15.62
   },
   "023f10a3936e662e": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.63
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.14
   },
   "4b32e162c74e300e": {
     "letter": "C",
@@ -73750,14 +73750,14 @@
     "total": 11.42
   },
   "299665dd5341bf8d": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.89
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.22
   },
   "3842a50b2a3772d1": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.16
+    "total": 16.16
   },
   "812d60613a2a7929": {
     "letter": "B",
@@ -73767,12 +73767,12 @@
   "d05459511c8d8535": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.34
+    "total": 13.33
   },
   "1456998add4dc0d4": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.06
+    "total": 17.89
   },
   "e82618e31b50b189": {
     "letter": "B",
@@ -73780,19 +73780,19 @@
     "total": 17.6
   },
   "94431d15b8ee4f4e": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 12.8
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.3
   },
   "5bd9ad4db23a6644": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.44
+    "total": 14.94
   },
   "4d1f01c06a43f41b": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.8
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.63
   },
   "127ff25ab651a437": {
     "letter": "C",
@@ -73802,7 +73802,7 @@
   "6c1bc4d17eda20f4": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.24
+    "total": 17.24
   },
   "9d097b7139ee6a0b": {
     "letter": "C",
@@ -73812,7 +73812,7 @@
   "973617fe6af4c030": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.84
+    "total": 16.67
   },
   "f828035c3e2c3288": {
     "letter": "B",
@@ -73822,7 +73822,7 @@
   "cceb82b3584010b7": {
     "letter": "A",
     "color": "#10B981",
-    "total": 18.23
+    "total": 18.24
   },
   "4691c6c908bb38a4": {
     "letter": "D",
@@ -73830,9 +73830,9 @@
     "total": 6.53
   },
   "eca09b6081863a1a": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.32
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.32
   },
   "fb13e55ed4d11bd0": {
     "letter": "C",
@@ -73855,9 +73855,9 @@
     "total": 14.79
   },
   "250eeeda84e62acd": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.15
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.15
   },
   "886eb05d9acc888f": {
     "letter": "B",
@@ -73872,7 +73872,7 @@
   "a07514996e6f1fd8": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.47
+    "total": 14.46
   },
   "96eb35aa866a52a5": {
     "letter": "B",
@@ -73932,7 +73932,7 @@
   "a3eb1abea51dfcd5": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.75
+    "total": 13.74
   },
   "fb470ebcd32665e0": {
     "letter": "B",
@@ -73960,14 +73960,14 @@
     "total": 17.58
   },
   "9850525fa67ef93c": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.52
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.51
   },
   "a91c33130bf626a5": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.01
+    "total": 14.0
   },
   "a2a3c1bb74734687": {
     "letter": "B",
@@ -73982,7 +73982,7 @@
   "e4eeb7bc31792a9a": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.98
+    "total": 13.98
   },
   "1a7ea32326398544": {
     "letter": "C",
@@ -74012,12 +74012,12 @@
   "ecc26816cc754c37": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.05
+    "total": 15.05
   },
   "b5dccb6b6f43eb49": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.95
+    "total": 12.96
   },
   "20c760b09ea77bad": {
     "letter": "C",
@@ -74057,7 +74057,7 @@
   "94025303c4d33de2": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.42
+    "total": 14.91
   },
   "ab8606ecbf9a1b68": {
     "letter": "C",
@@ -74065,19 +74065,19 @@
     "total": 12.74
   },
   "fccb9e70d47eeefc": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.45
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.95
   },
   "e90eb3e27ab1e8e6": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.25
+    "total": 14.75
   },
   "10ab08c1f81afd4e": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.93
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.43
   },
   "e6338328a5b5dbdb": {
     "letter": "B",
@@ -74102,7 +74102,7 @@
   "648002c34fcedd45": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.56
+    "total": 12.55
   },
   "5afb8abd14c8d640": {
     "letter": "B",
@@ -74152,7 +74152,7 @@
   "3b741f271575f44f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.85
+    "total": 11.84
   },
   "aa2d2a2aa1ad45a9": {
     "letter": "B",
@@ -74172,7 +74172,7 @@
   "6272e40a515496ce": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.22
+    "total": 14.21
   },
   "793f13d413f1443f": {
     "letter": "C",
@@ -74192,7 +74192,7 @@
   "bb9f960da835b642": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.23
+    "total": 11.22
   },
   "0d48d8843e2cb4ac": {
     "letter": "C",
@@ -74217,12 +74217,12 @@
   "134dbc4f9a90b442": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.69
+    "total": 14.68
   },
   "c6c4c77f4f024333": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.2
+    "total": 16.36
   },
   "a7c6293bdde5c55c": {
     "letter": "C",
@@ -74230,34 +74230,34 @@
     "total": 13.63
   },
   "354c94cabc7610ee": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 12.85
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.85
   },
   "12558b865298755f": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.39
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.72
   },
   "ccd76792ab916fbd": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.08
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.58
   },
   "3dc2fb05927e16fa": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.06
+    "total": 17.39
   },
   "fb9e476cfa60c940": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.55
+    "total": 17.88
   },
   "642152fbdcaee95e": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.07
+    "total": 17.57
   },
   "3400396fc9d69942": {
     "letter": "B",
@@ -74272,7 +74272,7 @@
   "7d997461296cf6ad": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.48
+    "total": 13.98
   },
   "bcb0517f718523ce": {
     "letter": "B",
@@ -74280,19 +74280,19 @@
     "total": 16.49
   },
   "cc6e0fde1c82726a": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.45
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.45
   },
   "0120c0f661044088": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.97
+    "total": 17.48
   },
   "b839b1ad3f3d09f2": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.48
+    "total": 13.98
   },
   "f3964e3aca81e469": {
     "letter": "B",
@@ -74302,22 +74302,22 @@
   "225708268a035b4e": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.96
+    "total": 15.96
   },
   "acee57e83f7b022d": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.36
+    "total": 12.86
   },
   "9d4ef4bb05ef412b": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.93
+    "total": 16.43
   },
   "5b091cb51d09c885": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.21
+    "total": 11.54
   },
   "30c4d594f5d4325b": {
     "letter": "D",
@@ -74327,7 +74327,7 @@
   "1712cd09f3ed06c6": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.92
+    "total": 16.26
   },
   "0aa8521c26b1b197": {
     "letter": "B",
@@ -74352,7 +74352,7 @@
   "e46e525ef2aa8fdc": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.71
+    "total": 16.21
   },
   "01dde2fb2d647d47": {
     "letter": "C",
@@ -74367,7 +74367,7 @@
   "a6f2026b4ff794a0": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.3
+    "total": 13.3
   },
   "2c972c2ab95fb691": {
     "letter": "C",
@@ -74390,9 +74390,9 @@
     "total": 12.6
   },
   "d18c19de61c3cd2a": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.85
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.18
   },
   "4c8d61168be9016b": {
     "letter": "C",
@@ -74400,19 +74400,19 @@
     "total": 13.09
   },
   "81533968e7f7c9b8": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 15.84
+    "letter": "A",
+    "color": "#10B981",
+    "total": 19.17
   },
   "c03ea1698fbaf993": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.51
+    "total": 10.52
   },
   "29efdba59e6a5ea1": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.84
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.34
   },
   "02c3aac421b05299": {
     "letter": "C",
@@ -74447,12 +74447,12 @@
   "8f9f5204d29ffa81": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.32
+    "total": 17.32
   },
   "933c5811087c5236": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.36
+    "total": 17.86
   },
   "8abafc69bb209156": {
     "letter": "B",
@@ -74462,22 +74462,22 @@
   "a81dd71067b43433": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.02
+    "total": 15.02
   },
   "30ed0e2e9fef8ead": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.08
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.08
   },
   "7a18872c5d6ce487": {
     "letter": "A",
     "color": "#10B981",
-    "total": 18.49
+    "total": 18.99
   },
   "bd4d9e48a88d65d8": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.96
+    "total": 16.96
   },
   "f0faf29f336d73b3": {
     "letter": "B",
@@ -74487,7 +74487,7 @@
   "71366c87ad1fb4f4": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.42
+    "total": 16.92
   },
   "a15bcd065e157019": {
     "letter": "C",
@@ -74497,12 +74497,12 @@
   "7bc9a802fb4b5c8d": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.44
+    "total": 13.43
   },
   "a0f51c91ee5153a8": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.83
+    "total": 17.83
   },
   "f30dcd349ac0e170": {
     "letter": "B",
@@ -74510,14 +74510,14 @@
     "total": 14.27
   },
   "65e0edf6acf6316a": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.33
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.33
   },
   "845e9257432e0f96": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.82
+    "total": 16.32
   },
   "e376a024f108aeea": {
     "letter": "C",
@@ -74530,39 +74530,39 @@
     "total": 17.34
   },
   "15e643c8da6e00d4": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.83
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.83
   },
   "39f62a2d41289f55": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.64
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.14
   },
   "e1d69bbbf34ea01b": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.51
+    "total": 13.01
   },
   "bbf909e570c342e7": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.12
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.79
   },
   "7a2c8deace1899d4": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.76
+    "total": 17.26
   },
   "a3d35f8d8f4cbb1c": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.28
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.28
   },
   "8527c1f1297eb714": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.28
+    "total": 17.61
   },
   "61f9145c7dd2607c": {
     "letter": "B",
@@ -74577,7 +74577,7 @@
   "14a06c59530e7a64": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.24
+    "total": 13.74
   },
   "269403ed22c33ffc": {
     "letter": "B",
@@ -74587,17 +74587,17 @@
   "2bca7575ca3024e9": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.4
+    "total": 13.9
   },
   "914679c83abd0c98": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.76
+    "total": 16.26
   },
   "8259c61976922418": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.57
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.57
   },
   "d1cd0adf1e990390": {
     "letter": "C",
@@ -74607,7 +74607,7 @@
   "c94fa8f69147eb9d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.71
+    "total": 17.2
   },
   "96c5761bdff7f9c5": {
     "letter": "C",
@@ -74622,47 +74622,47 @@
   "d8ea032065b2e041": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.17
+    "total": 16.67
   },
   "261de80164c400c8": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.18
+    "total": 17.18
   },
   "edf2ea877be1c51d": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.15
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.49
   },
   "f6cc566a64490c7c": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.66
+    "total": 17.66
   },
   "0960254d1d6dbd71": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.65
+    "total": 15.15
   },
   "a8320e2160ed8d0e": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.66
+    "total": 17.66
   },
   "b5e457e4cac32360": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.15
+    "total": 16.66
   },
   "e2b736f4e1c50540": {
     "letter": "A",
     "color": "#10B981",
-    "total": 18.18
+    "total": 19.68
   },
   "abc786f4355fdaa4": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.16
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.16
   },
   "88724d7fc3be5b9e": {
     "letter": "C",
@@ -74677,7 +74677,7 @@
   "3a50fabf09a0df28": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.13
+    "total": 14.13
   },
   "d0f4e26f16896a60": {
     "letter": "B",
@@ -74687,7 +74687,7 @@
   "cc9d9ab28a1844a5": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.63
+    "total": 17.63
   },
   "2dae9fce7e131167": {
     "letter": "C",
@@ -74695,19 +74695,19 @@
     "total": 11.84
   },
   "0aa839ac1a278ed1": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.62
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.12
   },
   "bc5c447f5dd42dc2": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.52
+    "total": 13.52
   },
   "5bca10408d00b93a": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.6
+    "total": 16.43
   },
   "81dda666e7e6aa68": {
     "letter": "B",
@@ -74720,9 +74720,9 @@
     "total": 12.85
   },
   "1c6417377fff3630": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.12
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 16.62
   },
   "ee32466571f26516": {
     "letter": "B",
@@ -74732,32 +74732,32 @@
   "be6de2ae6e293e17": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.35
+    "total": 13.85
   },
   "3b8191d8d0ae0214": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.12
+    "total": 16.62
   },
   "e122db11fd260398": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.59
+    "total": 9.09
   },
   "393a69e04bebd2fe": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.28
+    "total": 14.78
   },
   "779f56b056138090": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.59
+    "total": 17.25
   },
   "9807bf62cb62f68b": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.44
+    "total": 13.43
   },
   "fb60c9ad17844888": {
     "letter": "C",
@@ -74772,7 +74772,7 @@
   "deee20881ac6a288": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.59
+    "total": 17.59
   },
   "9e8417773e921549": {
     "letter": "B",
@@ -74782,12 +74782,12 @@
   "599455c99720586f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.22
+    "total": 13.72
   },
   "08eca28bc83d2b51": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.11
+    "total": 17.61
   },
   "04087a338ac3eb6a": {
     "letter": "B",
@@ -74822,7 +74822,7 @@
   "378f1054ca0d3eee": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.57
+    "total": 15.74
   },
   "5cb17235cdf2e709": {
     "letter": "D",
@@ -74842,7 +74842,7 @@
   "6e38ddd58e74d4cc": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.11
+    "total": 9.18
   },
   "1434ae881e9aaebc": {
     "letter": "B",
@@ -74862,12 +74862,12 @@
   "b2b685a862504977": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.56
+    "total": 12.56
   },
   "22b38e300365009b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.08
+    "total": 7.41
   },
   "8dee02ebd85b8705": {
     "letter": "D",
@@ -74877,7 +74877,7 @@
   "3e5e537c3931f55f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.95
+    "total": 11.95
   },
   "34819f4c7cb4edc9": {
     "letter": "B",
@@ -74922,7 +74922,7 @@
   "f39db7480099cb59": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.61
+    "total": 11.61
   },
   "8c6150c27a877e54": {
     "letter": "D",
@@ -74942,7 +74942,7 @@
   "56c0c6dab2fb515d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.7
+    "total": 7.69
   },
   "9886e6aab1edbd8e": {
     "letter": "D",
@@ -74957,12 +74957,12 @@
   "3a120ec687b169a0": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.64
+    "total": 7.98
   },
   "12ca374a93521d2e": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.94
+    "total": 15.94
   },
   "e22d09b79b6ccc0c": {
     "letter": "D",
@@ -75002,7 +75002,7 @@
   "d35394073fbd450f": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.66
+    "total": 7.99
   },
   "67e5bd936360603d": {
     "letter": "D",
@@ -75030,9 +75030,9 @@
     "total": 7.79
   },
   "cf9f3455398c0932": {
-    "letter": "F",
-    "color": "#6B7280",
-    "total": 5.75
+    "letter": "D",
+    "color": "#F97316",
+    "total": 6.08
   },
   "6968f46ebb1dc836": {
     "letter": "C",
@@ -75052,7 +75052,7 @@
   "5b472eccfa166e0f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.19
+    "total": 12.18
   },
   "5555165dd0776c74": {
     "letter": "D",
@@ -75070,9 +75070,9 @@
     "total": 6.66
   },
   "3eb3c256858b57e5": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.76
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.93
   },
   "45a39dd9e7028314": {
     "letter": "D",
@@ -75085,9 +75085,9 @@
     "total": 6.75
   },
   "e44404024e511aa2": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 7.65
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.76
   },
   "fda7933a1c5412b1": {
     "letter": "C",
@@ -75095,9 +75095,9 @@
     "total": 11.23
   },
   "32caae74d0217717": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.18
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 11.01
   },
   "003b36f46de22902": {
     "letter": "D",
@@ -75152,12 +75152,12 @@
   "7aa68420061ac2a5": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 4.98
+    "total": 5.31
   },
   "23b4110da3ef600f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.96
+    "total": 12.46
   },
   "eae0a7be8cbdede5": {
     "letter": "F",
@@ -75177,7 +75177,7 @@
   "b885d5eef90de484": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.93
+    "total": 6.92
   },
   "a88abf5c5cba49ca": {
     "letter": "D",
@@ -75212,7 +75212,7 @@
   "a43018d5ba3dee49": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.16
+    "total": 7.5
   },
   "51cab704c90b3563": {
     "letter": "D",
@@ -75237,12 +75237,12 @@
   "a2cb932dcd399d59": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.9
+    "total": 6.89
   },
   "0d427eb531f534ae": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.6
+    "total": 6.59
   },
   "bf654c04e9f797df": {
     "letter": "F",
@@ -75322,7 +75322,7 @@
   "7902bccccec97d53": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.87
+    "total": 16.87
   },
   "07250a6b2aa75318": {
     "letter": "C",
@@ -75332,7 +75332,7 @@
   "736bcf277eda1978": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.27
+    "total": 8.27
   },
   "7779e4a38b2e3bda": {
     "letter": "B",
@@ -75367,22 +75367,22 @@
   "a3e7026db89f00cf": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.06
+    "total": 15.56
   },
   "f1f51a22b849f280": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.57
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 16.74
   },
   "3d8fc56d96d968d5": {
     "letter": "A",
     "color": "#10B981",
-    "total": 19.07
+    "total": 21.24
   },
   "514b7f06d15b8511": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.63
+    "total": 12.62
   },
   "55c83848f39a2ab9": {
     "letter": "D",
@@ -75522,7 +75522,7 @@
   "b940d11c18e097ee": {
     "letter": "A",
     "color": "#10B981",
-    "total": 18.29
+    "total": 19.12
   },
   "fcfe7e27cddab80b": {
     "letter": "C",
@@ -75537,7 +75537,7 @@
   "7a768e6fcc5f27e2": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.77
+    "total": 16.1
   },
   "fc370855dc559476": {
     "letter": "D",
@@ -75562,12 +75562,12 @@
   "5a7b2b27581758ba": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.22
+    "total": 11.39
   },
   "b97ef16baa3f3c87": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.96
+    "total": 12.63
   },
   "485bec6471d41c67": {
     "letter": "C",
@@ -75595,8 +75595,8 @@
     "total": 13.83
   },
   "7def296be6f1a568": {
-    "letter": "D",
-    "color": "#F97316",
+    "letter": "F",
+    "color": "#6B7280",
     "total": 6.0
   },
   "873c186609527e85": {
@@ -75617,7 +75617,7 @@
   "6368e8108c37638d": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.86
+    "total": 13.36
   },
   "9b9c15cf50780c67": {
     "letter": "D",
@@ -75632,7 +75632,7 @@
   "80878cd6838eaf5c": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.91
+    "total": 13.41
   },
   "58d855797e3d2de2": {
     "letter": "C",
@@ -75640,9 +75640,9 @@
     "total": 11.82
   },
   "6e579350481b7e17": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.66
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.66
   },
   "64ffde810e0e985c": {
     "letter": "D",
@@ -75672,12 +75672,12 @@
   "cee513f20808cde6": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.26
+    "total": 16.26
   },
   "a522db7dcf5595e8": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.69
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.02
   },
   "628ef9c3621387a3": {
     "letter": "C",
@@ -75690,9 +75690,9 @@
     "total": 17.67
   },
   "752b080ebcf08549": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.71
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.71
   },
   "4aea28d88bfd1e74": {
     "letter": "B",
@@ -75702,7 +75702,7 @@
   "9058777c5c169285": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.84
+    "total": 11.67
   },
   "ec83b6252ff5704b": {
     "letter": "D",
@@ -75757,7 +75757,7 @@
   "1f721febc42a03f5": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.46
+    "total": 16.79
   },
   "fabf33308110195c": {
     "letter": "B",
@@ -75772,12 +75772,12 @@
   "660ba0158ed054fb": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.39
+    "total": 17.56
   },
   "94cfbb37ce3dac1d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.35
+    "total": 17.35
   },
   "d16d490963776c2d": {
     "letter": "B",
@@ -75797,7 +75797,7 @@
   "eeebab9f9d2ee221": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.07
+    "total": 14.41
   },
   "59b4c29da342f52b": {
     "letter": "F",
@@ -75805,9 +75805,9 @@
     "total": 5.57
   },
   "8c1101d6aaeb8fa8": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.22
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.55
   },
   "a73dff7a8cf0d802": {
     "letter": "C",
@@ -75857,12 +75857,12 @@
   "e4c6fa66556d60b4": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.77
+    "total": 16.94
   },
   "5caf4830d12b6db7": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.27
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.77
   },
   "63c1dc686791143b": {
     "letter": "C",
@@ -75877,7 +75877,7 @@
   "d46d76cf17281ab9": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.69
+    "total": 16.69
   },
   "a9876abc5c070e4d": {
     "letter": "D",
@@ -75910,14 +75910,14 @@
     "total": 13.66
   },
   "21a64824f3e772c3": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 12.42
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.42
   },
   "c478115844b3f591": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.16
+    "total": 17.66
   },
   "d94cea9a230f5c6b": {
     "letter": "B",
@@ -75932,7 +75932,7 @@
   "e2c1668396ce9bed": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.62
+    "total": 6.61
   },
   "cb4ca90b955afbb4": {
     "letter": "B",
@@ -75942,7 +75942,7 @@
   "b012fc55b118e3f4": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.94
+    "total": 11.93
   },
   "050ca3a815c68e90": {
     "letter": "F",
@@ -75952,7 +75952,7 @@
   "ab724e2bd1eb1393": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.15
+    "total": 17.15
   },
   "8e911022c61d0584": {
     "letter": "F",
@@ -75977,7 +75977,7 @@
   "381733c06acb4b2b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.28
+    "total": 7.62
   },
   "00d4dd3d2dd91582": {
     "letter": "D",
@@ -75990,14 +75990,14 @@
     "total": 8.25
   },
   "24554f0a0a8b2cb2": {
-    "letter": "F",
-    "color": "#6B7280",
-    "total": 5.88
+    "letter": "D",
+    "color": "#F97316",
+    "total": 6.21
   },
   "22ffedde2a161fe1": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.81
+    "total": 11.31
   },
   "a379390b68a4cf2a": {
     "letter": "C",
@@ -76007,7 +76007,7 @@
   "0636b92a5fa69dae": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.77
+    "total": 5.76
   },
   "50ecdbc964fdb41c": {
     "letter": "D",
@@ -76027,7 +76027,7 @@
   "a12ea53427624866": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.0
+    "total": 13.0
   },
   "cd397c969e9c36b0": {
     "letter": "D",
@@ -76037,12 +76037,12 @@
   "37f8262e80909d97": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.93
+    "total": 15.26
   },
   "caf08de5581ccd26": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.94
+    "total": 11.44
   },
   "8f5007f838215478": {
     "letter": "C",
@@ -76052,7 +76052,7 @@
   "01b4ec5a329d8160": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.36
+    "total": 14.7
   },
   "a006a0344cf49ce4": {
     "letter": "F",
@@ -76067,7 +76067,7 @@
   "da13cc530cb8b7e1": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.8
+    "total": 11.79
   },
   "d611456375f52392": {
     "letter": "C",
@@ -76077,7 +76077,7 @@
   "d5f32a7baa3071c6": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.9
+    "total": 11.89
   },
   "b5dd8b764e7ffffd": {
     "letter": "C",
@@ -76112,7 +76112,7 @@
   "ac9f03c2fd755e2e": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.91
+    "total": 8.08
   },
   "5d95a0031294068c": {
     "letter": "D",
@@ -76227,7 +76227,7 @@
   "990a541cbec5ce5c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.37
+    "total": 6.36
   },
   "1636604ee5cd43e7": {
     "letter": "D",
@@ -76242,12 +76242,12 @@
   "e6e7351d649abfec": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.61
+    "total": 9.78
   },
   "e66dec35fe6e0e70": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.45
+    "total": 7.12
   },
   "c4293a795ca6bf5b": {
     "letter": "F",
@@ -76292,12 +76292,12 @@
   "2972cf2e00af7bed": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.27
+    "total": 5.28
   },
   "83a1acf632a46a77": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.47
+    "total": 6.46
   },
   "5c45577700d43b30": {
     "letter": "F",
@@ -76310,9 +76310,9 @@
     "total": 5.71
   },
   "6e2b5909030986c6": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.05
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.05
   },
   "2e2c9e8477cbb053": {
     "letter": "D",
@@ -76342,7 +76342,7 @@
   "502465b0a8ac9c1d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.49
+    "total": 6.48
   },
   "cde2ccfd76770251": {
     "letter": "C",
@@ -76377,7 +76377,7 @@
   "80bf7cc2fd4eb2c1": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.78
+    "total": 7.79
   },
   "7cce28d29ea78beb": {
     "letter": "D",
@@ -76392,7 +76392,7 @@
   "3f12a83720f31e55": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.52
+    "total": 13.69
   },
   "990c58bd46a136c8": {
     "letter": "F",
@@ -76417,7 +76417,7 @@
   "22667a00ae61014d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.29
+    "total": 6.28
   },
   "80e6d106e2644bf2": {
     "letter": "D",
@@ -76562,7 +76562,7 @@
   "647466f28b3af0e7": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.3
+    "total": 13.3
   },
   "ce8b131d99aadb1c": {
     "letter": "F",
@@ -76575,9 +76575,9 @@
     "total": 15.89
   },
   "531ded8deda13221": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.04
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.04
   },
   "7af8ef343ea138eb": {
     "letter": "D",
@@ -76645,9 +76645,9 @@
     "total": 4.92
   },
   "58cd7c7fe92dbe94": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.5
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.0
   },
   "e6e8f3f6f013b77f": {
     "letter": "C",
@@ -76662,7 +76662,7 @@
   "ff798c77ae29f9c5": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.0
+    "total": 15.5
   },
   "c553cb77e99d75c8": {
     "letter": "D",
@@ -76692,7 +76692,7 @@
   "01c2856b1aaedc34": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.37
+    "total": 10.71
   },
   "b9585cb456e28fcb": {
     "letter": "B",
@@ -76702,7 +76702,7 @@
   "1bba05a609648c1c": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.32
+    "total": 15.65
   },
   "50aa8b01fdbf55d9": {
     "letter": "D",
@@ -76722,7 +76722,7 @@
   "ef8f711ba98e7b12": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.27
+    "total": 10.44
   },
   "e5e26e4c29340e91": {
     "letter": "D",
@@ -76732,7 +76732,7 @@
   "6b3c65498353c1fb": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.27
+    "total": 16.44
   },
   "0b0035c3d5274dee": {
     "letter": "C",
@@ -76745,9 +76745,9 @@
     "total": 15.98
   },
   "7912f2968a1906cd": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.73
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.07
   },
   "18273f31214a0aaf": {
     "letter": "C",
@@ -76757,7 +76757,7 @@
   "86cbd9fff84c7408": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.06
+    "total": 13.39
   },
   "8491e3322762f6a3": {
     "letter": "C",
@@ -76767,12 +76767,12 @@
   "e2e597b4a830350c": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.58
+    "total": 15.42
   },
   "d8c84c1e2844bcb0": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.19
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.03
   },
   "23ec82ac86bab06a": {
     "letter": "C",
@@ -76782,12 +76782,12 @@
   "1e49ca23cd96a712": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.32
+    "total": 13.99
   },
   "27972df8044eaf67": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.79
+    "total": 7.12
   },
   "e219dbc809d81213": {
     "letter": "B",
@@ -76807,12 +76807,12 @@
   "f9bf8a49faa3afe3": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.05
+    "total": 14.38
   },
   "13ac5b6250808cfb": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.65
+    "total": 15.65
   },
   "12561449290c1e55": {
     "letter": "C",
@@ -76832,7 +76832,7 @@
   "34043225617a11eb": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.11
+    "total": 16.61
   },
   "d5f544613d817840": {
     "letter": "D",
@@ -76840,14 +76840,14 @@
     "total": 6.95
   },
   "952673c194630526": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.51
+    "letter": "A",
+    "color": "#10B981",
+    "total": 19.01
   },
   "d5be823c8184dd0e": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.09
+    "total": 8.43
   },
   "d3cd8c36f4adb172": {
     "letter": "C",
@@ -76857,7 +76857,7 @@
   "0e627c22f4b99279": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.65
+    "total": 12.15
   },
   "916aae4bb575337a": {
     "letter": "C",
@@ -76872,12 +76872,12 @@
   "241f42ebbfff1fec": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.57
+    "total": 12.23
   },
   "858d2a2d3b8656d0": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.56
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.22
   },
   "0177843e29a54d52": {
     "letter": "B",
@@ -76887,17 +76887,17 @@
   "883773ff07f7227a": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.91
+    "total": 13.91
   },
   "18424f69165aa62f": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.69
+    "total": 15.86
   },
   "01280e392eebc3f2": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.55
+    "total": 12.55
   },
   "0cc79757262c1a1a": {
     "letter": "C",
@@ -76917,7 +76917,7 @@
   "930e9b57bd247fc2": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.15
+    "total": 13.14
   },
   "68c4da4f84a4ffe1": {
     "letter": "D",
@@ -76942,7 +76942,7 @@
   "ab89f0786c9dc077": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.24
+    "total": 11.57
   },
   "4062910a0d67295f": {
     "letter": "D",
@@ -76962,12 +76962,12 @@
   "aa3624f713cf526f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.1
+    "total": 13.44
   },
   "73ee195d556acad9": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.07
+    "total": 15.57
   },
   "fa0883d960768c9d": {
     "letter": "D",
@@ -76997,12 +76997,12 @@
   "c5a1193a6a7f0f2a": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.51
+    "total": 13.17
   },
   "cab20998b895c7c8": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 14.0
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.33
   },
   "53260a75fd088057": {
     "letter": "C",
@@ -77015,14 +77015,14 @@
     "total": 5.46
   },
   "41635f3b2355e7b3": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.45
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.78
   },
   "9284aadcb8c31b54": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.78
+    "total": 12.61
   },
   "ec742de1e8fe9a41": {
     "letter": "D",
@@ -77077,12 +77077,12 @@
   "2f3c8aef0f20abea": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.64
+    "total": 6.63
   },
   "3d783f0f1c23d806": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.72
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.22
   },
   "fab7cc8dd685689f": {
     "letter": "F",
@@ -77090,9 +77090,9 @@
     "total": 5.32
   },
   "b9aae043de2f0452": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.33
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.33
   },
   "6b4e9c3727e46aca": {
     "letter": "D",
@@ -77117,7 +77117,7 @@
   "be27481bbae6d07d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.29
+    "total": 15.79
   },
   "60c12275fe8ede4c": {
     "letter": "B",
@@ -77127,17 +77127,17 @@
   "a6c2b3cf5202559d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.79
+    "total": 16.29
   },
   "fbf5c1d518be34fb": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.03
+    "total": 15.7
   },
   "6788611afa07c139": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.26
+    "total": 9.09
   },
   "cf571baf1e61d830": {
     "letter": "D",
@@ -77152,7 +77152,7 @@
   "21ccfbfb08de5aa7": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.58
+    "total": 16.25
   },
   "9e9a1b06d715f2c1": {
     "letter": "C",
@@ -77185,9 +77185,9 @@
     "total": 12.68
   },
   "118ea1d18416699a": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.7
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.87
   },
   "d3739ebb02a76fe6": {
     "letter": "D",
@@ -77217,7 +77217,7 @@
   "2dd8d952f909a3d0": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.69
+    "total": 8.02
   },
   "71fe6b1595b40bb8": {
     "letter": "D",
@@ -77290,9 +77290,9 @@
     "total": 13.51
   },
   "0b5b8e948ecbba1a": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.5
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.17
   },
   "888b18e668e5cdb7": {
     "letter": "D",
@@ -77302,22 +77302,22 @@
   "2393614a145d230b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.51
+    "total": 8.01
   },
   "d4f65951ae053203": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.83
+    "total": 12.49
   },
   "e0ed5e639a3b3a57": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.43
+    "total": 12.93
   },
   "ea81b0a9ebb8a3fa": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.76
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.09
   },
   "f005cf6aa21a1969": {
     "letter": "D",
@@ -77327,7 +77327,7 @@
   "dee27fa2e3d6ecd7": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.89
+    "total": 11.89
   },
   "5567950a46f66e00": {
     "letter": "C",
@@ -77357,7 +77357,7 @@
   "4f0c7422f5cc932d": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.6
+    "total": 13.76
   },
   "be9eaf4e3abf4f77": {
     "letter": "D",
@@ -77367,7 +77367,7 @@
   "e5092903b7d21103": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.56
+    "total": 17.89
   },
   "290306da9c4a88f7": {
     "letter": "C",
@@ -77387,7 +77387,7 @@
   "2fa9d41e7b3c396a": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.45
+    "total": 6.78
   },
   "0e496ccad6ef5b14": {
     "letter": "D",
@@ -77397,7 +77397,7 @@
   "970eee33cb6a4a98": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.49
+    "total": 15.83
   },
   "282ba504d585433d": {
     "letter": "F",
@@ -77410,9 +77410,9 @@
     "total": 5.71
   },
   "05b7b7debe4d52ba": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.92
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 11.09
   },
   "0ac19b2395d1ef2f": {
     "letter": "F",
@@ -77422,7 +77422,7 @@
   "3ad79284135a33b5": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.21
+    "total": 8.71
   },
   "936fb2c240359fc8": {
     "letter": "D",
@@ -77432,7 +77432,7 @@
   "97c51f4c429efc74": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.26
+    "total": 9.1
   },
   "e884e260db7abc13": {
     "letter": "C",
@@ -77492,7 +77492,7 @@
   "736c91e0526bc9f8": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.38
+    "total": 15.21
   },
   "6cb1bd47ffe0b25f": {
     "letter": "D",
@@ -77507,7 +77507,7 @@
   "3b941374183e2415": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.15
+    "total": 9.65
   },
   "0707bf1f12fbae80": {
     "letter": "F",
@@ -77517,7 +77517,7 @@
   "7c8b948036dda1a9": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.32
+    "total": 8.82
   },
   "10dc63fcaf6d867c": {
     "letter": "D",
@@ -77672,12 +77672,12 @@
   "3348419b4db29d6c": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.05
+    "total": 10.22
   },
   "1479f0ad52995288": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.77
+    "total": 7.27
   },
   "52e65f22ca9773a4": {
     "letter": "D",
@@ -77702,12 +77702,12 @@
   "f34aeb52b4602717": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.41
+    "total": 7.41
   },
   "ca606f9098fa1da1": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.86
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.2
   },
   "aa40cbdfbc450104": {
     "letter": "D",
@@ -77747,17 +77747,17 @@
   "2d45d42e3e0a49ad": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.95
+    "total": 16.95
   },
   "c947e4bb0a8bf1d9": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 8.87
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.87
   },
   "d3e5709d5151cdeb": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.78
+    "total": 8.78
   },
   "9aa4d551d90e3594": {
     "letter": "B",
@@ -77765,14 +77765,14 @@
     "total": 15.57
   },
   "691c6a86f2e1f9e1": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 14.5
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.17
   },
   "24ac9ef82afd660a": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 7.98
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.31
   },
   "881eae51f33f5149": {
     "letter": "B",
@@ -77792,22 +77792,22 @@
   "18122625218d70cd": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.14
+    "total": 7.64
   },
   "db2ea671a023e113": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.89
+    "total": 16.23
   },
   "74f04419035db169": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.87
+    "total": 8.7
   },
   "75e4cd475de486e2": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.4
+    "total": 12.74
   },
   "a08fc3ba3215fa69": {
     "letter": "C",
@@ -77817,12 +77817,12 @@
   "bf454aac79b2b0c0": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.29
+    "total": 12.29
   },
   "389bbbde7226dff4": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.89
+    "total": 8.55
   },
   "e8f3683f2c0a6d9d": {
     "letter": "D",
@@ -77832,27 +77832,27 @@
   "8b88deab35ba9203": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.27
+    "total": 16.93
   },
   "430f466049a2beb3": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.54
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.87
   },
   "cde8c2af0b57155e": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.17
+    "total": 14.5
   },
   "239e52060705c1dc": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.26
+    "total": 15.76
   },
   "d6b77f7ea8705649": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.92
+    "total": 9.42
   },
   "8dec0bf8e9ac758d": {
     "letter": "F",
@@ -77860,9 +77860,9 @@
     "total": 5.6
   },
   "3348cff1edefe43f": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.69
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.03
   },
   "8554385c360ca3b4": {
     "letter": "C",
@@ -77897,7 +77897,7 @@
   "c28888d5e0212264": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.16
+    "total": 12.83
   },
   "e99998f68b31a571": {
     "letter": "C",
@@ -77910,24 +77910,24 @@
     "total": 14.03
   },
   "487e385d4b26c302": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 12.65
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.15
   },
   "a00aa8aba89ec8a8": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 12.99
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.49
   },
   "65a3ae84e7c5d1d4": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 8.09
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 11.13
   },
   "43e13696940e4345": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.62
+    "total": 17.29
   },
   "21a654e960f332f6": {
     "letter": "D",
@@ -77952,22 +77952,22 @@
   "95e96859c4141797": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.21
+    "total": 6.54
   },
   "4e8295172f6ab58b": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.08
+    "total": 16.42
   },
   "231aa04d175ec275": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.07
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.4
   },
   "a82c7604e97359aa": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.56
+    "total": 16.56
   },
   "a2831a3222f63026": {
     "letter": "C",
@@ -77992,7 +77992,7 @@
   "2778ce5473b8e5f5": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.04
+    "total": 17.38
   },
   "66a246cca9964212": {
     "letter": "D",
@@ -78002,12 +78002,12 @@
   "97a1f8f25069295d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.75
+    "total": 8.08
   },
   "75552e12a091c1c1": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.76
+    "total": 15.09
   },
   "d02a523bba7e1229": {
     "letter": "F",
@@ -78017,7 +78017,7 @@
   "58fd70cbd7a5905f": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.5
+    "total": 7.84
   },
   "d367e3de1a7a7c70": {
     "letter": "B",
@@ -78032,12 +78032,12 @@
   "2d7ea82e8f438f3e": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.84
+    "total": 9.0
   },
   "2fe326b22bd10cfd": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.98
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.31
   },
   "e1ef5cc42a06872e": {
     "letter": "B",
@@ -78050,19 +78050,19 @@
     "total": 7.45
   },
   "e3b4560fafb5236c": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.81
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.14
   },
   "58016594b4994523": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.15
+    "total": 14.65
   },
   "afcd560230deac6f": {
-    "letter": "F",
-    "color": "#6B7280",
-    "total": 5.69
+    "letter": "D",
+    "color": "#F97316",
+    "total": 6.19
   },
   "439e4bf11aecb6bc": {
     "letter": "D",
@@ -78070,9 +78070,9 @@
     "total": 7.45
   },
   "2521fdb52f6ffffd": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 12.56
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.22
   },
   "6bceecd2b02e2786": {
     "letter": "D",
@@ -78087,7 +78087,7 @@
   "84e85d3126989c59": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.93
+    "total": 16.43
   },
   "2a138a47bf0db00a": {
     "letter": "D",
@@ -78097,7 +78097,7 @@
   "b0b49bc9bdc97cf3": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.4
+    "total": 8.06
   },
   "e52bae31bde1d4ac": {
     "letter": "D",
@@ -78107,17 +78107,17 @@
   "37f788ae1205d05f": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.39
+    "total": 7.89
   },
   "364d88e502e8bb60": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.42
+    "total": 8.08
   },
   "d0fd3925f4915554": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.44
+    "total": 17.11
   },
   "11d3cab618d15fdd": {
     "letter": "D",
@@ -78127,7 +78127,7 @@
   "27a638f5f702a0a1": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.61
+    "total": 7.6
   },
   "48e3102c85faa97f": {
     "letter": "D",
@@ -78142,7 +78142,7 @@
   "0e80c61e9cfacb66": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.4
+    "total": 8.9
   },
   "cf7bcc48b6b79dfd": {
     "letter": "D",
@@ -78152,7 +78152,7 @@
   "1ff3f6123bfb48f8": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.31
+    "total": 16.82
   },
   "87049a25803de186": {
     "letter": "D",
@@ -78162,17 +78162,17 @@
   "6cb4cc28db29bb8e": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.26
+    "total": 16.09
   },
   "589ed46655152e7f": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.09
+    "total": 15.42
   },
   "e7b7792f6802b6cd": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.68
+    "total": 12.01
   },
   "7cee43d3368e7bd4": {
     "letter": "D",
@@ -78197,7 +78197,7 @@
   "c4f250f653bae6b2": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.92
+    "total": 8.42
   },
   "07fb8131f802bfb7": {
     "letter": "D",
@@ -78210,9 +78210,9 @@
     "total": 7.44
   },
   "c9e4309a1cf4fa05": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 7.79
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.94
   },
   "53e9ce2320b45cd5": {
     "letter": "C",
@@ -78222,7 +78222,7 @@
   "de43f3aa84e3a74d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.4
+    "total": 15.73
   },
   "0ac840ca7edc9d38": {
     "letter": "D",
@@ -78242,7 +78242,7 @@
   "1715ed7288525dd2": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.9
+    "total": 17.23
   },
   "5bfa3ddd4ddf1d18": {
     "letter": "C",
@@ -78252,7 +78252,7 @@
   "e2a13e66ae874d24": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.82
+    "total": 17.16
   },
   "6ab0e93aef7733bc": {
     "letter": "D",
@@ -78270,19 +78270,19 @@
     "total": 13.27
   },
   "e0a86eb82812b6cb": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.59
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.25
   },
   "f7c4384f43630d5e": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.23
+    "total": 12.73
   },
   "67526e9ec0607573": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.5
+    "total": 7.49
   },
   "7cb3bd7b6bb973d7": {
     "letter": "D",
@@ -78292,17 +78292,17 @@
   "df1f8595dc1158a3": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.0
+    "total": 7.34
   },
   "8bee697f573b5ffb": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 17.26
+    "total": 17.76
   },
   "7cd418660976f9b0": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.7
+    "total": 7.7
   },
   "811b3d6a0333d9a0": {
     "letter": "C",
@@ -78312,27 +78312,27 @@
   "e596c0b028eb8e15": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.07
+    "total": 13.74
   },
   "45952bfb78afa5d1": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.25
+    "total": 12.09
   },
   "46ce40811ff2c501": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.73
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.06
   },
   "0b29def92ff3fad4": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.46
+    "total": 6.8
   },
   "6ee569f36a3681c1": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.72
+    "total": 9.39
   },
   "c979a2f9f1f889dd": {
     "letter": "C",
@@ -78342,7 +78342,7 @@
   "b842cca5f06167ce": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.95
+    "total": 8.29
   },
   "f625fb3887a6467b": {
     "letter": "D",
@@ -78350,9 +78350,9 @@
     "total": 6.6
   },
   "9df8e6a4e511fc53": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.19
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.53
   },
   "8a83a9c46c2cf572": {
     "letter": "B",
@@ -78362,12 +78362,12 @@
   "0f13fdcebbd27271": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.09
+    "total": 13.59
   },
   "ac0c08ef50a6eb7f": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.46
+    "total": 7.96
   },
   "019af7c67a1f45c5": {
     "letter": "C",
@@ -78375,14 +78375,14 @@
     "total": 13.66
   },
   "8a367bf093b81bf4": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 10.94
+    "letter": "D",
+    "color": "#F97316",
+    "total": 9.94
   },
   "ed9a692aa91ca557": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.14
+    "total": 8.81
   },
   "f0a0bc4565cee4a1": {
     "letter": "D",
@@ -78392,17 +78392,17 @@
   "1ab988951a41f2a1": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.6
+    "total": 8.93
   },
   "289c9baf96d85260": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.13
+    "total": 9.97
   },
   "d669483fd560cce1": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.28
+    "total": 12.29
   },
   "b9172b51ac2788f5": {
     "letter": "D",
@@ -78437,27 +78437,27 @@
   "b457814078511906": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.46
+    "total": 10.96
   },
   "c99ee81a2de47945": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 13.73
+    "total": 13.72
   },
   "9e6ed23f7d827620": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.45
+    "total": 8.44
   },
   "ab048df4dcc96a7f": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 12.61
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.95
   },
   "3c4d9ffc55500b4d": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 10.56
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.22
   },
   "1f2cec3a46a7fc93": {
     "letter": "D",
@@ -78467,7 +78467,7 @@
   "5b280b3b385d7294": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.65
+    "total": 9.64
   },
   "324010516c8f4d18": {
     "letter": "D",
@@ -78487,7 +78487,7 @@
   "2171162d80a9a3c0": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.13
+    "total": 9.14
   },
   "27737c7f38cd6a7a": {
     "letter": "C",
@@ -78532,7 +78532,7 @@
   "8ae412d4646ead8f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.0
+    "total": 12.5
   },
   "3f4de21a60a0b2b3": {
     "letter": "C",
@@ -78547,12 +78547,12 @@
   "db329b903ce30771": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.5
+    "total": 11.5
   },
   "c642bf8d56175013": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.75
+    "total": 8.08
   },
   "fe9b5b568defb4d9": {
     "letter": "D",
@@ -78577,7 +78577,7 @@
   "1a4165835b7b264c": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.5
+    "total": 11.83
   },
   "f4b1e43ce71fa716": {
     "letter": "C",
@@ -78587,7 +78587,7 @@
   "6b34d61966c677ed": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.0
+    "total": 12.5
   },
   "7fe50038e27106bc": {
     "letter": "C",
@@ -78597,12 +78597,12 @@
   "6abfd621312394d3": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.45
+    "total": 7.95
   },
   "8d8c3c6433ee90f2": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.5
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 11.0
   },
   "71ab20238d94318e": {
     "letter": "A",
@@ -78612,7 +78612,7 @@
   "425004dc1965dd90": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.75
+    "total": 8.58
   },
   "8e93c7c2db91e0ed": {
     "letter": "D",
@@ -78622,12 +78622,12 @@
   "6ce8b19d8aeeca68": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.04
+    "total": 7.54
   },
   "7a605c57decd2df3": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.59
+    "total": 8.92
   },
   "a5873da4d89df10b": {
     "letter": "C",
@@ -78637,22 +78637,22 @@
   "67a79859b4f4075a": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.0
+    "total": 12.33
   },
   "f401bdd491039045": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.0
+    "total": 12.83
   },
   "6b26eb394e696f52": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.85
+    "total": 8.02
   },
   "05b075c470460bbe": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.04
+    "total": 7.54
   },
   "55c54dad5239a906": {
     "letter": "A",
@@ -78677,7 +78677,7 @@
   "d7243088d69d4b7a": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.0
+    "total": 12.83
   },
   "3fb257983a9120d2": {
     "letter": "B",
@@ -78685,19 +78685,19 @@
     "total": 16.0
   },
   "48a5d2a1f8168138": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.75
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.25
   },
   "bc8dafeec7d84239": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.0
+    "total": 13.33
   },
   "c362499f17bd7e96": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.5
+    "total": 11.17
   },
   "53cf5e0f61cb1638": {
     "letter": "C",
@@ -78707,7 +78707,7 @@
   "b41d661c6eaee0e3": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.49
+    "total": 11.16
   },
   "364ff789fab73f89": {
     "letter": "C",
@@ -78715,9 +78715,9 @@
     "total": 12.32
   },
   "eaa28f8f40916087": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 10.49
+    "letter": "D",
+    "color": "#F97316",
+    "total": 9.49
   },
   "79c6e856ada55c78": {
     "letter": "C",
@@ -78795,9 +78795,9 @@
     "total": 14.75
   },
   "f36ba5d156810ccf": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.75
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.08
   },
   "3416a3ebb354d393": {
     "letter": "C",
@@ -78810,9 +78810,9 @@
     "total": 13.75
   },
   "bae38c3e9e01356f": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.75
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.08
   },
   "c2d937b66457aa64": {
     "letter": "B",
@@ -78897,7 +78897,7 @@
   "3157372c11868469": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.29
+    "total": 5.28
   },
   "e6209270d1c56cee": {
     "letter": "C",
@@ -78917,12 +78917,12 @@
   "0efcf3ea12032588": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.25
+    "total": 12.75
   },
   "f9de118a712456cb": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.25
+    "total": 9.25
   },
   "a9ff996f631ee426": {
     "letter": "D",
@@ -78942,7 +78942,7 @@
   "813ad5c17524eb4d": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.15
+    "total": 11.58
   },
   "5e01552dd61ce638": {
     "letter": "B",
@@ -78982,7 +78982,7 @@
   "82c4580d65f1a1a4": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.69
+    "total": 5.68
   },
   "9dfb89537e366748": {
     "letter": "D",
@@ -79197,7 +79197,7 @@
   "29f4288b1a3195e9": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.56
+    "total": 11.55
   },
   "fcb69000f6c2ff8c": {
     "letter": "C",
@@ -79357,12 +79357,12 @@
   "25fb6b2e5c0b08df": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.75
+    "total": 8.75
   },
   "4ad88f9d7f7d172b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.75
+    "total": 8.75
   },
   "5a18876202b6ffdd": {
     "letter": "C",
@@ -79372,7 +79372,7 @@
   "ab49699549ef4983": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.75
+    "total": 8.75
   },
   "c25a2b49b0f4327f": {
     "letter": "C",
@@ -79435,9 +79435,9 @@
     "total": 12.75
   },
   "fddb6a7fae83581e": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.75
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.75
   },
   "ad509b1bab1527a6": {
     "letter": "F",
@@ -79497,7 +79497,7 @@
   "eab9cc51dfe12b9c": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.73
+    "total": 12.56
   },
   "425b882cba72d793": {
     "letter": "D",
@@ -79512,7 +79512,7 @@
   "3640887f8e296a8b": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.08
+    "total": 14.42
   },
   "b9404d30a53e477f": {
     "letter": "F",
@@ -79522,7 +79522,7 @@
   "33365f67d50a5e7c": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.75
+    "total": 13.08
   },
   "59fb30db3777994d": {
     "letter": "F",
@@ -79567,7 +79567,7 @@
   "0bb51e439df28c72": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.79
+    "total": 6.78
   },
   "5804fe70a6bce78a": {
     "letter": "F",
@@ -79602,12 +79602,12 @@
   "6c35db3ebadf9a21": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.75
+    "total": 7.75
   },
   "f1b69e09c4f36ae0": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.1
+    "total": 6.09
   },
   "17b74c9e3f026354": {
     "letter": "D",
@@ -79707,7 +79707,7 @@
   "2eb3a14aed52d42a": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.08
+    "total": 9.08
   },
   "63031e2800bf1b97": {
     "letter": "D",
@@ -80152,7 +80152,7 @@
   "7263aa00f0c5210c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.44
+    "total": 6.43
   },
   "d6674182f490cb3a": {
     "letter": "C",
@@ -82342,7 +82342,7 @@
   "56dfd84c3728fd02": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.08
+    "total": 15.08
   },
   "ee34bc53c0145beb": {
     "letter": "D",
@@ -82432,7 +82432,7 @@
   "8d7b8dafbab856d9": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.08
+    "total": 9.08
   },
   "508006db822982c3": {
     "letter": "D",
@@ -82467,7 +82467,7 @@
   "8b6be50f3e2f8fba": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.25
+    "total": 12.75
   },
   "41723e0263bdd045": {
     "letter": "D",
@@ -82485,9 +82485,9 @@
     "total": 5.72
   },
   "46aaa56e53bfc4d1": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 14.75
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 13.75
   },
   "4cf072fdb2ca9a97": {
     "letter": "F",
@@ -82672,7 +82672,7 @@
   "18f195edeb4d7765": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.08
+    "total": 9.08
   },
   "10713392befd14fe": {
     "letter": "D",
@@ -82697,7 +82697,7 @@
   "414539f6236a46cc": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.36
+    "total": 12.35
   },
   "0f08b4be40de3245": {
     "letter": "C",
@@ -82765,9 +82765,9 @@
     "total": 4.5
   },
   "ed8dc920d537ad7e": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.03
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.03
   },
   "5aff8225bd77e08c": {
     "letter": "C",
@@ -82782,7 +82782,7 @@
   "7f70cd857a633a08": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.54
+    "total": 15.54
   },
   "dc44fc1c0cee7186": {
     "letter": "C",
@@ -82810,9 +82810,9 @@
     "total": 4.5
   },
   "a307f8f061a098f2": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.46
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.13
   },
   "719209faacecfa0b": {
     "letter": "B",
@@ -82867,7 +82867,7 @@
   "6740607201f7373c": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.61
+    "total": 5.6
   },
   "4c14859d96b89c88": {
     "letter": "B",
@@ -83002,7 +83002,7 @@
   "5f54febce5d8961a": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.1
+    "total": 15.09
   },
   "0b8ed9eeb8e7582f": {
     "letter": "C",
@@ -83012,12 +83012,12 @@
   "7677d7e97145f23c": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.74
+    "total": 16.08
   },
   "edd705a847311264": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.51
+    "total": 15.51
   },
   "20009f7926c42b67": {
     "letter": "F",
@@ -83312,7 +83312,7 @@
   "6b44277f3ffed6c7": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.77
+    "total": 11.76
   },
   "055e8c8f13d81c75": {
     "letter": "D",
@@ -83397,7 +83397,7 @@
   "4af8ed38a24837b5": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.74
+    "total": 5.73
   },
   "f7753afe89faeec9": {
     "letter": "F",
@@ -83532,7 +83532,7 @@
   "9a9e308940e3edb8": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.46
+    "total": 6.45
   },
   "0b080671fc2c4c91": {
     "letter": "B",
@@ -83550,9 +83550,9 @@
     "total": 15.86
   },
   "0a9504884fda2d28": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.54
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 17.09
   },
   "2bb3c4b61b46158e": {
     "letter": "C",
@@ -83587,7 +83587,7 @@
   "1f9c285ebeb54b9b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.44
+    "total": 6.43
   },
   "98f3886b3e6d93be": {
     "letter": "F",
@@ -83717,7 +83717,7 @@
   "aa97e71b540f637a": {
     "letter": "D",
     "color": "#F97316",
-    "total": 6.09
+    "total": 6.08
   },
   "349417595a37ba33": {
     "letter": "F",
@@ -84030,14 +84030,14 @@
     "total": 11.89
   },
   "f8c60641b40670d2": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 17.94
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.94
   },
   "f4ee5345e6927d46": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.12
+    "total": 14.11
   },
   "57397c4839c7347b": {
     "letter": "B",
@@ -84272,12 +84272,12 @@
   "3f0019a634dfdc3c": {
     "letter": "A",
     "color": "#10B981",
-    "total": 18.18
+    "total": 19.18
   },
   "74ba4313fba40c49": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.94
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.28
   },
   "5903ee59064e8e98": {
     "letter": "F",
@@ -84412,7 +84412,7 @@
   "ca712b4a4b3c390e": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.11
+    "total": 16.61
   },
   "2046434015a0a0f0": {
     "letter": "F",
@@ -84527,17 +84527,17 @@
   "9d5d1c9a3506ce5d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "d92a1cb9fa9dabdc": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "e4159fce0a5cb6e3": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "e648ec42c57736fc": {
     "letter": "D",
@@ -84547,17 +84547,17 @@
   "58ead0bbc7b0341d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "47d6f7d1d80dd75b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "5604d8b89e6cac3c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "37bd9166243903e6": {
     "letter": "D",
@@ -84567,22 +84567,22 @@
   "5f15958e4000ed08": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "d9e8b73fdadb4776": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "850d171ff12ac7c5": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "5395e8a0f4812ba8": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "1e43731c0e452da9": {
     "letter": "D",
@@ -84592,17 +84592,17 @@
   "66923f554e948ad9": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "178b2f4c83011c67": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "b910c5d78a3c9f53": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "4c51e97efad58d22": {
     "letter": "D",
@@ -84617,12 +84617,12 @@
   "d7f6877d6c6faf12": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "55ee64032cb0b906": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "cf3ab820359caa5b": {
     "letter": "D",
@@ -84632,27 +84632,27 @@
   "b26832fa32a990a5": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "107c8daa2cd60aab": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "e7c38a3ffe3b5300": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "d237b4edbb79990b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "b2b3b9e5ddd060ab": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "2b4a0a01635eec0d": {
     "letter": "D",
@@ -84692,7 +84692,7 @@
   "5c183b0c40c18523": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.39
+    "total": 12.38
   },
   "09a46ace41d254d7": {
     "letter": "B",
@@ -84717,412 +84717,412 @@
   "cb41597fa0d88ad9": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "4eec4cd84b2e3a81": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "668bafe73f527c62": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "8f4fe57e7b295d61": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "4080552f6d58d481": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "74ab7af0758512f5": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.8
+    "total": 17.3
   },
   "79fec53ff23c0224": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.39
+    "total": 6.38
   },
   "6c01f5c4cf4e2af0": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "a1365cc626de9c80": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "b5eb183f4f4622c6": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "3399bfad6f46b70e": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "24ac49c57d11f319": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "f6732d3e573f141f": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "2d5a5c8bd3c83638": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.5
+    "total": 10.5
   },
   "c8de1feb01ae0a5b": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "21f673d732dd04aa": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "0c6a22d83c909220": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "af8b3993b04a865b": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "d75b4f299345d084": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "40b7a42343b3be85": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "fb5689ce29579405": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "8ded4d40ef5a7a91": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "4864f1dd4c1e06a4": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "227f57e98006f375": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.41
+    "total": 15.75
   },
   "388919e497f05940": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 7.06
   },
   "b43f63cb27c4b771": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 7.72
   },
   "cfe2bdf19e6d0903": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 7.72
   },
   "b47cb6c4128a9d87": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 7.72
   },
   "bce9bc5934cc65bb": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 7.05
   },
   "02ab3e0f0aa4d228": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 7.05
   },
   "05707066c09cdbd0": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 7.72
   },
   "5950f33177fcb407": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 7.72
   },
   "fb164630455cd9db": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 7.72
   },
   "85373dcc53b8eb8f": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 7.05
   },
   "d8ce956ed5db883f": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.06
+    "total": 7.05
   },
   "8bba2ac1c9d1cb95": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.05
+    "total": 7.72
   },
   "e8cc85470e65a2cd": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.05
+    "total": 7.72
   },
   "8ce5df7b25ad054b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.05
+    "total": 7.72
   },
   "902974b0f50d1571": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.05
+    "total": 7.05
   },
   "75881cd06c261529": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "b7d0053ed192f6dc": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "4f9b017258231ce5": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "f2f93d8df7b01444": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "caf702457e5b69b4": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "c0cfcdb0b9b93295": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "3bfdb5952b2f80c3": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "4207a10269bf6c27": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "4a13e3e4d5c8ecf6": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.93
+    "total": 6.92
   },
   "506371c6e5c03fb7": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.9
+    "total": 7.9
   },
   "683e772155aea7a7": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.78
+    "total": 6.78
   },
   "0d24d6b5e2abb635": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.72
+    "total": 11.72
   },
   "26a8e56127ef3403": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 6.64
+    "letter": "F",
+    "color": "#6B7280",
+    "total": 5.64
   },
   "1d5a6a775abc6c85": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.0
+    "total": 10.0
   },
   "4a5036e65fce82be": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "f37a66a1eeae8cd9": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "98483804cf2ab28f": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "26b5eed2e119ed9a": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "da96d5ebba7c2902": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "0deeb3fda3e2d0cf": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.0
+    "total": 10.0
   },
   "a6c180f42a32fe4e": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "8567f522b21d7609": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "97ffca9c2058552e": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "a71b43d172e910bb": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "b29b53a31f15dce4": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "99463a33e9e1473e": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "02941c41c1ac9eae": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "8c847be0e3c7e410": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "91ce33ee4f8a689c": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "506c1b0eabe41ef9": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "b603bc768f2ddf2e": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "78445981e7278e48": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "08a3557b1091899e": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "bf0a176d3c86fd70": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "074278b1b4301dbc": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "d95dae3dc51b263d": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "9862a64962efbac3": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "5cb35488b842ba04": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "28565ec7b0cba616": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "df4bb482a6619216": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "193034e2b77c8811": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "644f1cd3ef92db32": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "a72859f54a171328": {
     "letter": "F",
     "color": "#6B7280",
-    "total": 5.5
+    "total": 4.5
   },
   "f49a6d75e4343705": {
     "letter": "C",
@@ -85177,7 +85177,7 @@
   "5b1cce98f1c559f5": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.97
+    "total": 16.47
   },
   "e3e0501cd49a519e": {
     "letter": "D",
@@ -85192,17 +85192,17 @@
   "4d22fe81100dc677": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.87
+    "total": 7.86
   },
   "a760df448116196b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.87
+    "total": 7.86
   },
   "835865cfd8f0639b": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.87
+    "total": 8.53
   },
   "8c70e25ba034306f": {
     "letter": "D",
@@ -85212,12 +85212,12 @@
   "ddddc4b11c578e58": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.86
+    "total": 8.53
   },
   "9e59b5dbe3948d6d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.86
+    "total": 8.53
   },
   "2fcb9170031ee5ad": {
     "letter": "D",
@@ -85227,7 +85227,7 @@
   "466bb196cad8a2cf": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.86
+    "total": 8.53
   },
   "f622530d6824210a": {
     "letter": "D",
@@ -85282,17 +85282,17 @@
   "4396bb4806167008": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.87
+    "total": 8.53
   },
   "c3f1c7b8ad9d906c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.86
+    "total": 8.53
   },
   "26141333d56e23d5": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.87
+    "total": 7.86
   },
   "48f54033c0fb62cb": {
     "letter": "B",
@@ -85512,17 +85512,17 @@
   "622824f1c470f0c6": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.86
+    "total": 8.53
   },
   "bbb86893d5f2de22": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.87
+    "total": 8.53
   },
   "de576cb809f8e448": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.87
+    "total": 7.86
   },
   "4e306b1176eecc5e": {
     "letter": "D",
@@ -85532,12 +85532,12 @@
   "ffaf1898f2a25c1c": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.87
+    "total": 7.86
   },
   "6acfa4eed1d5c4c5": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.87
+    "total": 7.86
   },
   "6603936373082987": {
     "letter": "A",
@@ -85587,7 +85587,7 @@
   "315849ed588e0169": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.5
+    "total": 16.5
   },
   "bb34f0d2d5f0b38f": {
     "letter": "D",
@@ -85597,7 +85597,7 @@
   "3ac5d0adab8cdd5b": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 12.75
+    "total": 12.74
   },
   "9cc67677afaa0a3c": {
     "letter": "C",
@@ -85682,12 +85682,12 @@
   "80587bd1eac0b952": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.55
+    "total": 16.88
   },
   "d41fbbf8a8a13192": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.96
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.29
   },
   "1127cde22877e06f": {
     "letter": "A",
@@ -85717,7 +85717,7 @@
   "9706a2bcb6bf5db9": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.66
+    "total": 15.16
   },
   "c3b672d44bddffde": {
     "letter": "F",
@@ -85847,12 +85847,12 @@
   "7afe8dbb78c40f25": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.69
+    "total": 17.19
   },
   "7f1e096b38b193bd": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.86
+    "total": 8.53
   },
   "dffc5759f59d172c": {
     "letter": "D",
@@ -85890,9 +85890,9 @@
     "total": 5.5
   },
   "a392b9beac399d11": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.75
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.08
   },
   "c22e5d22b6734c21": {
     "letter": "D",
@@ -85900,9 +85900,9 @@
     "total": 7.75
   },
   "7e69229fc2585b58": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.75
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.08
   },
   "4c77a29557ec6513": {
     "letter": "B",
@@ -85952,7 +85952,7 @@
   "d9f07d6da7a46746": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.25
+    "total": 12.25
   },
   "629ad14a1e3e0885": {
     "letter": "A",
@@ -87767,7 +87767,7 @@
   "17f73bc3210a97c8": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.51
+    "total": 15.5
   },
   "2a66aeec5c3abb45": {
     "letter": "B",
@@ -87857,12 +87857,12 @@
   "b204bc38d8a704e5": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.86
+    "total": 7.85
   },
   "fb26a06ce3a73ca8": {
     "letter": "D",
     "color": "#F97316",
-    "total": 7.85
+    "total": 8.52
   },
   "302f54b19657a022": {
     "letter": "D",
@@ -87922,12 +87922,12 @@
   "a7d6cec4eb3138dc": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.11
+    "total": 15.11
   },
   "8363a7fcb040c1b7": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.77
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 15.27
   },
   "419c2461fc93b860": {
     "letter": "F",
@@ -87960,9 +87960,9 @@
     "total": 13.94
   },
   "b038e287617cbca2": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.16
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.16
   },
   "90345e8fd9398e1f": {
     "letter": "D",
@@ -87977,7 +87977,7 @@
   "058a18308de965fb": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.11
+    "total": 9.61
   },
   "ae5321168d85f7c2": {
     "letter": "C",
@@ -88132,7 +88132,7 @@
   "bce534ab53e29520": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.94
+    "total": 11.44
   },
   "8f827f92d767300d": {
     "letter": "B",
@@ -88172,7 +88172,7 @@
   "f7536952e4b88794": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.25
+    "total": 11.58
   },
   "083ff8f464ee82ec": {
     "letter": "D",
@@ -88187,7 +88187,7 @@
   "fde34a7e3988221b": {
     "letter": "A",
     "color": "#10B981",
-    "total": 19.49
+    "total": 19.5
   },
   "d30306ca8a4e6966": {
     "letter": "F",
@@ -88235,9 +88235,9 @@
     "total": 7.85
   },
   "5cd1cc59be553072": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.5
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.0
   },
   "bb6287185de39335": {
     "letter": "C",
@@ -88247,7 +88247,7 @@
   "2654ac07f5c4ba35": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.37
+    "total": 17.53
   },
   "070affe927b1e1a8": {
     "letter": "D",
@@ -88797,7 +88797,7 @@
   "5c862f2a5d1933dd": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.46
+    "total": 15.47
   },
   "20cefbb19352192c": {
     "letter": "D",
@@ -89612,12 +89612,12 @@
   "0ab252d647235b44": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.52
+    "total": 16.19
   },
   "6b0031f453a6bad2": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.24
+    "total": 15.74
   },
   "536c5affdf186bbb": {
     "letter": "B",
@@ -89637,7 +89637,7 @@
   "e76853fa69bdcb5e": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.2
+    "total": 16.21
   },
   "7e40d1a79c395726": {
     "letter": "B",
@@ -89655,44 +89655,44 @@
     "total": 17.22
   },
   "bc49f32863f98d35": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 6.5
+    "letter": "F",
+    "color": "#6B7280",
+    "total": 5.5
   },
   "3dc4784432ef4b82": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 6.5
+    "letter": "F",
+    "color": "#6B7280",
+    "total": 5.5
   },
   "15895d1f2372b384": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 6.5
+    "letter": "F",
+    "color": "#6B7280",
+    "total": 5.5
   },
   "d08fabb0a14eea99": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 6.5
+    "letter": "F",
+    "color": "#6B7280",
+    "total": 5.5
   },
   "b9049b7ab8a51445": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 6.5
+    "letter": "F",
+    "color": "#6B7280",
+    "total": 5.5
   },
   "1f6ee0a7f38e5a11": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 6.5
+    "letter": "F",
+    "color": "#6B7280",
+    "total": 5.5
   },
   "ab39491feb15cec3": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 6.5
+    "letter": "F",
+    "color": "#6B7280",
+    "total": 5.5
   },
   "c1a5ae3dee55a7d5": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.14
+    "total": 14.14
   },
   "c85bc30d57ea23d6": {
     "letter": "B",
@@ -89782,12 +89782,12 @@
   "0f06398da6c3f491": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.47
+    "total": 15.81
   },
   "4f63b7ed1a40c19c": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.66
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 16.0
   },
   "bf422f45794b65a0": {
     "letter": "C",
@@ -89932,7 +89932,7 @@
   "471064ff07234cff": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.89
+    "total": 15.89
   },
   "58d791d3a79b953f": {
     "letter": "B",
@@ -89977,7 +89977,7 @@
   "898522a3b5ee2763": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.77
+    "total": 17.27
   },
   "e0f9e606ff59f4b9": {
     "letter": "C",
@@ -90240,9 +90240,9 @@
     "total": 7.75
   },
   "18c0ef2a765b8edd": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.99
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.49
   },
   "890c6b05cb614f32": {
     "letter": "A",
@@ -90522,7 +90522,7 @@
   "f4fe1dcf07cb51b2": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.8
+    "total": 9.79
   },
   "5977ce649b7d9ffc": {
     "letter": "C",
@@ -90567,7 +90567,7 @@
   "8c7c9cb951934dea": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.37
+    "total": 10.87
   },
   "1b39d565c5029075": {
     "letter": "B",
@@ -90852,7 +90852,7 @@
   "733af188e25ffd56": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.1
+    "total": 11.6
   },
   "cd01d51a581b80e1": {
     "letter": "A",
@@ -90877,7 +90877,7 @@
   "c6d573f7310dd848": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.5
+    "total": 10.83
   },
   "736596c68b218614": {
     "letter": "C",
@@ -90942,7 +90942,7 @@
   "93b19a58dc9e5789": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.8
+    "total": 17.3
   },
   "10972863441f0166": {
     "letter": "B",
@@ -90962,7 +90962,7 @@
   "b8d1f3978570f37d": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.96
+    "total": 15.47
   },
   "ffd425c12225907e": {
     "letter": "D",
@@ -90977,12 +90977,12 @@
   "162b429ca39ff321": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.8
+    "total": 9.46
   },
   "f125203b7a097c90": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.8
+    "total": 9.47
   },
   "f16a45b6f42a2bef": {
     "letter": "B",
@@ -91072,7 +91072,7 @@
   "3677cbd80580cba7": {
     "letter": "A",
     "color": "#10B981",
-    "total": 19.23
+    "total": 19.24
   },
   "fd87a068e219f4d6": {
     "letter": "D",
@@ -91127,12 +91127,12 @@
   "91458103372badfa": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 14.83
+    "total": 16.34
   },
   "ebe58e392eb602b6": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.07
+    "total": 16.06
   },
   "abecc37297f81977": {
     "letter": "B",
@@ -91147,12 +91147,12 @@
   "b80be3cea62440c4": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.11
+    "total": 16.45
   },
   "c3cc0a498d9719e0": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 15.66
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.49
   },
   "9a03847610fe0325": {
     "letter": "D",
@@ -91272,7 +91272,7 @@
   "7dad63da64e4934e": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.04
+    "total": 16.37
   },
   "e4525607d417aade": {
     "letter": "D",
@@ -91362,7 +91362,7 @@
   "59c7f5835701bfff": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.89
+    "total": 16.9
   },
   "aca681ea74432e42": {
     "letter": "D",
@@ -91657,12 +91657,12 @@
   "9041df072278b237": {
     "letter": "D",
     "color": "#F97316",
-    "total": 8.8
+    "total": 9.47
   },
   "64ce9b388c49e909": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 15.88
+    "total": 17.89
   },
   "5243b3b5781f419b": {
     "letter": "C",
@@ -91807,7 +91807,7 @@
   "da206877235ffb1a": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.91
+    "total": 17.24
   },
   "eef4091a0e6c5b4d": {
     "letter": "D",
@@ -91872,12 +91872,12 @@
   "69f6a0bfdd144a5b": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 10.11
+    "total": 11.95
   },
   "c9af452a203bac64": {
-    "letter": "D",
-    "color": "#F97316",
-    "total": 9.18
+    "letter": "C",
+    "color": "#F59E0B",
+    "total": 10.18
   },
   "789d6a622fefc50e": {
     "letter": "D",
@@ -92237,7 +92237,7 @@
   "f22243c9c31e4b10": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.33
+    "total": 16.51
   },
   "1a1aa1eeb4732177": {
     "letter": "B",
@@ -92257,7 +92257,7 @@
   "a4bf4e7fc889862d": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.75
+    "total": 9.8
   },
   "079d46bf69803f26": {
     "letter": "B",
@@ -92277,12 +92277,12 @@
   "0350df61e6c28e90": {
     "letter": "D",
     "color": "#F97316",
-    "total": 9.66
+    "total": 9.67
   },
   "346251658e456b51": {
-    "letter": "C",
-    "color": "#F59E0B",
-    "total": 13.49
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.83
   },
   "821b1ae12db99421": {
     "letter": "A",
@@ -92327,7 +92327,7 @@
   "59ded5e99f39e59f": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.86
+    "total": 11.88
   },
   "fb8f13c66e758179": {
     "letter": "A",
@@ -92337,12 +92337,12 @@
   "d7b24507adb307c9": {
     "letter": "B",
     "color": "#3B82F6",
-    "total": 16.75
+    "total": 16.77
   },
   "9b3ea6ba00c46523": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.23
+    "total": 11.24
   },
   "61b44e0fb0793412": {
     "letter": "B",
@@ -92350,14 +92350,14 @@
     "total": 15.5
   },
   "cc626f18daa9f22c": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 16.34
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.18
   },
   "7d1447d53b326209": {
-    "letter": "B",
-    "color": "#3B82F6",
-    "total": 15.8
+    "letter": "A",
+    "color": "#10B981",
+    "total": 18.16
   },
   "161b0791a44d1084": {
     "letter": "B",
@@ -92377,12 +92377,12 @@
   "2980edb4f7c4808c": {
     "letter": "A",
     "color": "#10B981",
-    "total": 18.43
+    "total": 18.82
   },
   "8e1e929a96a10f53": {
     "letter": "C",
     "color": "#F59E0B",
-    "total": 11.74
+    "total": 11.75
   },
   "c610c520ddfded89": {
     "letter": "D",
@@ -92428,5 +92428,30 @@
     "letter": "A",
     "color": "#10B981",
     "total": 18.0
+  },
+  "ce1825cdc5fe7e07": {
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 16.97
+  },
+  "e02f85762ca633f4": {
+    "letter": "D",
+    "color": "#F97316",
+    "total": 9.25
+  },
+  "627f2086197713a3": {
+    "letter": "B",
+    "color": "#3B82F6",
+    "total": 14.75
+  },
+  "d8b0bf4777b6d82c": {
+    "letter": "D",
+    "color": "#F97316",
+    "total": 9.75
+  },
+  "3e79c6718670b2f9": {
+    "letter": "D",
+    "color": "#F97316",
+    "total": 8.75
   }
 }
