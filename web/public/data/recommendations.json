@@ -31,6 +31,16 @@
   },
   {
     "rank": 4,
+    "tool_id": "17c877f3c7f176fd",
+    "name": "assafelovic/gpt-researcher",
+    "url": "https://github.com/assafelovic/gpt-researcher",
+    "category": "mcp_server",
+    "letter": "A",
+    "score": 0.9,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 5,
     "tool_id": "88a4bd0fbc51dfc1",
     "name": "nukeop/nuclear",
     "url": "https://github.com/nukeop/nuclear",
@@ -40,7 +50,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 5,
+    "rank": 6,
     "tool_id": "ce9450c3e068e59c",
     "name": "microsoft/mcp-for-beginners",
     "url": "https://github.com/microsoft/mcp-for-beginners",
@@ -50,7 +60,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 6,
+    "rank": 7,
     "tool_id": "a7120db1c4edd30e",
     "name": "triggerdotdev/trigger.dev",
     "url": "https://github.com/triggerdotdev/trigger.dev",
@@ -60,7 +70,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 7,
+    "rank": 8,
     "tool_id": "ebcf72ba8deff69d",
     "name": "yusufkaraaslan/Skill_Seekers",
     "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
@@ -70,7 +80,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 8,
+    "rank": 9,
     "tool_id": "2696e75fee93bc6e",
     "name": "DeusData/codebase-memory-mcp",
     "url": "https://github.com/DeusData/codebase-memory-mcp",
@@ -80,7 +90,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA,tool-scout"
   },
   {
-    "rank": 9,
+    "rank": 10,
     "tool_id": "e25dbd259c0056f9",
     "name": "HKUDS/nanobot",
     "url": "https://github.com/HKUDS/nanobot",
@@ -90,7 +100,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 10,
+    "rank": 11,
     "tool_id": "68310ed34aa5e9f6",
     "name": "wshobson/agents",
     "url": "https://github.com/wshobson/agents",
@@ -100,21 +110,11 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 11,
+    "rank": 12,
     "tool_id": "17051c8b1c993b89",
     "name": "davila7/claude-code-templates",
     "url": "https://github.com/davila7/claude-code-templates",
     "category": "claude_plugin",
-    "letter": "A",
-    "score": 0.9,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 12,
-    "tool_id": "eab69d436ac6f5d2",
-    "name": "Panniantong/Agent-Reach",
-    "url": "https://github.com/Panniantong/Agent-Reach",
-    "category": "mcp_server",
     "letter": "A",
     "score": 0.9,
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
@@ -261,6 +261,16 @@
   },
   {
     "rank": 27,
+    "tool_id": "f409397a60158241",
+    "name": "career-ops-hq/career-ops",
+    "url": "https://github.com/career-ops-hq/career-ops",
+    "category": "claude_plugin",
+    "letter": "A",
+    "score": 0.9,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 28,
     "tool_id": "ec33e6755592a747",
     "name": "reactive-resume/reactive-resume",
     "url": "https://github.com/reactive-resume/reactive-resume",
@@ -270,7 +280,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 28,
+    "rank": 29,
     "tool_id": "c4ea73417b1315f3",
     "name": "tonhowtf/omniget",
     "url": "https://github.com/tonhowtf/omniget",
@@ -280,7 +290,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 29,
+    "rank": 30,
     "tool_id": "d1d885d512d13ccc",
     "name": "codewhale-hq/Codewhale",
     "url": "https://github.com/codewhale-hq/Codewhale",
@@ -290,7 +300,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 30,
+    "rank": 31,
     "tool_id": "587cae6ad4bb7f7d",
     "name": "trailhq/Trail-Code",
     "url": "https://github.com/trailhq/Trail-Code",
@@ -300,7 +310,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 31,
+    "rank": 32,
     "tool_id": "741c1858d24ba132",
     "name": "kajisho5/ffmpeg-skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill",
@@ -310,7 +320,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 32,
+    "rank": 33,
     "tool_id": "c7bbe63ecb77db9b",
     "name": "DayuanJiang/next-ai-draw-io",
     "url": "https://github.com/DayuanJiang/next-ai-draw-io",
@@ -320,7 +330,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 33,
+    "rank": 34,
     "tool_id": "f555cdf176e93799",
     "name": "xerj-org/xerj",
     "url": "https://github.com/xerj-org/xerj",
@@ -330,7 +340,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 34,
+    "rank": 35,
     "tool_id": "71ab20238d94318e",
     "name": "simstudioai/sim",
     "url": "https://github.com/simstudioai/sim",
@@ -340,7 +350,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 35,
+    "rank": 36,
     "tool_id": "f620f34044905e6d",
     "name": "ruvnet/RuView",
     "url": "https://github.com/ruvnet/RuView",
@@ -350,7 +360,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 36,
+    "rank": 37,
     "tool_id": "813339bf946b6ad4",
     "name": "vercel-labs/agent-desktop",
     "url": "https://github.com/vercel-labs/agent-desktop",
@@ -360,7 +370,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 37,
+    "rank": 38,
     "tool_id": "19016c866a0d1ec8",
     "name": "nexu-io/openmotion",
     "url": "https://github.com/nexu-io/openmotion",
@@ -370,7 +380,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 38,
+    "rank": 39,
     "tool_id": "d17f6c3688498011",
     "name": "erkamyaman/rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
@@ -380,7 +390,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 39,
+    "rank": 40,
     "tool_id": "f933fe3d93f01fa3",
     "name": "mdiri-ai/SoduWork",
     "url": "https://github.com/mdiri-ai/SoduWork",
@@ -390,7 +400,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 40,
+    "rank": 41,
     "tool_id": "d3b36e6b8ed2339f",
     "name": "gitroomhq/postiz-app",
     "url": "https://github.com/gitroomhq/postiz-app",
@@ -400,22 +410,12 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 41,
+    "rank": 42,
     "tool_id": "a9d491f862c84e11",
     "name": "atuinsh/atuin",
     "url": "https://github.com/atuinsh/atuin",
     "category": "mcp_server",
     "letter": "B",
-    "score": 0.9,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 42,
-    "tool_id": "0034d907fd694f2a",
-    "name": "strands-agents/harness-sdk",
-    "url": "https://github.com/strands-agents/harness-sdk",
-    "category": "mcp_server",
-    "letter": "A",
     "score": 0.9,
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
@@ -426,11 +426,21 @@
     "url": "https://github.com/gary23w/f-ck_data_brokers",
     "category": "mcp_server",
     "letter": "A",
-    "score": 0.899,
+    "score": 0.9,
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
     "rank": 44,
+    "tool_id": "0034d907fd694f2a",
+    "name": "strands-agents/harness-sdk",
+    "url": "https://github.com/strands-agents/harness-sdk",
+    "category": "mcp_server",
+    "letter": "A",
+    "score": 0.9,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 45,
     "tool_id": "3cd7896e5e5210b2",
     "name": "vastsa/PI-Desktop",
     "url": "https://github.com/vastsa/PI-Desktop",
@@ -440,7 +450,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 45,
+    "rank": 46,
     "tool_id": "f4a38fa8704ab8f2",
     "name": "EL4CTEO/fast-anything",
     "url": "https://github.com/EL4CTEO/fast-anything",
@@ -450,7 +460,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 46,
+    "rank": 47,
     "tool_id": "890c6b05cb614f32",
     "name": "n8n-io/nod",
     "url": "https://github.com/n8n-io/nod",
@@ -460,23 +470,13 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 47,
+    "rank": 48,
     "tool_id": "be01399faa544c95",
     "name": "KKKKhazix/agent-autoloop",
     "url": "https://github.com/KKKKhazix/agent-autoloop",
     "category": "mcp_server",
     "letter": "A",
     "score": 0.898,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 48,
-    "tool_id": "7ee877929909ac4f",
-    "name": "open-multi-agent/open-multi-agent",
-    "url": "https://github.com/open-multi-agent/open-multi-agent",
-    "category": "mcp_server",
-    "letter": "A",
-    "score": 0.897,
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
