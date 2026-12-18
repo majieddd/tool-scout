@@ -481,9 +481,9 @@
   },
   {
     "rank": 49,
-    "tool_id": "1127cde22877e06f",
-    "name": "vAPI-Network/vapi-network",
-    "url": "https://github.com/vAPI-Network/vapi-network",
+    "tool_id": "7ee877929909ac4f",
+    "name": "open-multi-agent/open-multi-agent",
+    "url": "https://github.com/open-multi-agent/open-multi-agent",
     "category": "mcp_server",
     "letter": "A",
     "score": 0.897,
@@ -491,12 +491,12 @@
   },
   {
     "rank": 50,
-    "tool_id": "2c9e9d9199c516b1",
-    "name": "oomol-lab/open-connector",
-    "url": "https://github.com/oomol-lab/open-connector",
+    "tool_id": "1127cde22877e06f",
+    "name": "vAPI-Network/vapi-network",
+    "url": "https://github.com/vAPI-Network/vapi-network",
     "category": "mcp_server",
     "letter": "A",
-    "score": 0.896,
+    "score": 0.897,
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   }
 ]
