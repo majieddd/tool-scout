@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T02:59:22.668024Z",
-  "live_tools": 18988,
+  "generated_at": "2026-12-26T09:18:02.381442Z",
+  "live_tools": 19014,
   "last_crawl": {
-    "started_at": "2026-12-26T02:56:09",
-    "ended_at": "2026-12-26T02:59:08.248981",
-    "new_tools": 5,
+    "started_at": "2026-12-26T09:10:28",
+    "ended_at": "2026-12-26T09:17:47.105102",
+    "new_tools": 28,
     "errors": "[]"
   },
   "last_llm_call_at": null
