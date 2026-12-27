@@ -431,16 +431,6 @@
   },
   {
     "rank": 44,
-    "tool_id": "1127cde22877e06f",
-    "name": "vAPI-Network/vapi-network",
-    "url": "https://github.com/vAPI-Network/vapi-network",
-    "category": "mcp_server",
-    "letter": "A",
-    "score": 0.897,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 45,
     "tool_id": "2c9e9d9199c516b1",
     "name": "oomol-lab/open-connector",
     "url": "https://github.com/oomol-lab/open-connector",
@@ -450,7 +440,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 46,
+    "rank": 45,
     "tool_id": "d4f28533cc199068",
     "name": "onehumanbeing/esp32-iphone-agent",
     "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
@@ -460,7 +450,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 47,
+    "rank": 46,
     "tool_id": "2980edb4f7c4808c",
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
@@ -470,7 +460,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 48,
+    "rank": 47,
     "tool_id": "5720873393b5d31a",
     "name": "TabularisDB/tabularis",
     "url": "https://github.com/TabularisDB/tabularis",
@@ -480,7 +470,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA,tool-scout"
   },
   {
-    "rank": 49,
+    "rank": 48,
     "tool_id": "4b88c907cbb197eb",
     "name": "IvanMurzak/Unity-MCP",
     "url": "https://github.com/IvanMurzak/Unity-MCP",
@@ -490,10 +480,20 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 50,
+    "rank": 49,
     "tool_id": "5a87258851287ccc",
     "name": "goodnight000/api-anything",
     "url": "https://github.com/goodnight000/api-anything",
+    "category": "mcp_server",
+    "letter": "A",
+    "score": 0.894,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 50,
+    "tool_id": "fdd10a9cf3bab09b",
+    "name": "stickerdaniel/linkedin-mcp-server",
+    "url": "https://github.com/stickerdaniel/linkedin-mcp-server",
     "category": "mcp_server",
     "letter": "A",
     "score": 0.894,
