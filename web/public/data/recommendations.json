@@ -131,16 +131,6 @@
   },
   {
     "rank": 14,
-    "tool_id": "fc31d0ba2caa8529",
-    "name": "deepset-ai/haystack",
-    "url": "https://github.com/deepset-ai/haystack",
-    "category": "mcp_server",
-    "letter": "A",
-    "score": 0.9,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 15,
     "tool_id": "0417ecbbab9ba4a8",
     "name": "headroomlabs-ai/headroom",
     "url": "https://github.com/headroomlabs-ai/headroom",
@@ -150,7 +140,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 16,
+    "rank": 15,
     "tool_id": "faa30639e929042c",
     "name": "stablyai/orca",
     "url": "https://github.com/stablyai/orca",
@@ -160,7 +150,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 17,
+    "rank": 16,
     "tool_id": "49cb8bfed962a939",
     "name": "1jehuang/jcode",
     "url": "https://github.com/1jehuang/jcode",
@@ -170,7 +160,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 18,
+    "rank": 17,
     "tool_id": "a08913f6e399bb42",
     "name": "morluto/rea",
     "url": "https://github.com/morluto/rea",
@@ -180,10 +170,20 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 19,
+    "rank": 18,
     "tool_id": "a90095619e2346ef",
     "name": "OpenByteInc/QuantDinger",
     "url": "https://github.com/OpenByteInc/QuantDinger",
+    "category": "mcp_server",
+    "letter": "A",
+    "score": 0.9,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 19,
+    "tool_id": "d08cb4995a03f6dd",
+    "name": "NanmiCoder/cc-haha",
+    "url": "https://github.com/NanmiCoder/cc-haha",
     "category": "mcp_server",
     "letter": "A",
     "score": 0.9,
@@ -401,16 +401,6 @@
   },
   {
     "rank": 41,
-    "tool_id": "f4a38fa8704ab8f2",
-    "name": "EL4CTEO/fast-anything",
-    "url": "https://github.com/EL4CTEO/fast-anything",
-    "category": "mcp_server",
-    "letter": "A",
-    "score": 0.899,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 42,
     "tool_id": "890c6b05cb614f32",
     "name": "n8n-io/nod",
     "url": "https://github.com/n8n-io/nod",
@@ -420,7 +410,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 43,
+    "rank": 42,
     "tool_id": "be01399faa544c95",
     "name": "KKKKhazix/agent-autoloop",
     "url": "https://github.com/KKKKhazix/agent-autoloop",
@@ -430,10 +420,20 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 44,
+    "rank": 43,
     "tool_id": "2980edb4f7c4808c",
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
+    "category": "mcp_server",
+    "letter": "A",
+    "score": 0.897,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 44,
+    "tool_id": "1127cde22877e06f",
+    "name": "vAPI-Network/vapi-network",
+    "url": "https://github.com/vAPI-Network/vapi-network",
     "category": "mcp_server",
     "letter": "A",
     "score": 0.897,
@@ -461,16 +461,6 @@
   },
   {
     "rank": 47,
-    "tool_id": "c12cde44c23f185d",
-    "name": "ag2ai/ag2",
-    "url": "https://github.com/ag2ai/ag2",
-    "category": "mcp_server",
-    "letter": "A",
-    "score": 0.895,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 48,
     "tool_id": "4b88c907cbb197eb",
     "name": "IvanMurzak/Unity-MCP",
     "url": "https://github.com/IvanMurzak/Unity-MCP",
@@ -480,7 +470,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 49,
+    "rank": 48,
     "tool_id": "5a87258851287ccc",
     "name": "goodnight000/api-anything",
     "url": "https://github.com/goodnight000/api-anything",
@@ -490,12 +480,22 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 50,
+    "rank": 49,
     "tool_id": "fdd10a9cf3bab09b",
     "name": "stickerdaniel/linkedin-mcp-server",
     "url": "https://github.com/stickerdaniel/linkedin-mcp-server",
     "category": "mcp_server",
     "letter": "A",
+    "score": 0.894,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 50,
+    "tool_id": "9214bed5700ce3f3",
+    "name": "gptme/gptme",
+    "url": "https://github.com/gptme/gptme",
+    "category": "harness",
+    "letter": "B",
     "score": 0.894,
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   }
