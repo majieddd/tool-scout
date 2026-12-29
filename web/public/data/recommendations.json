@@ -121,6 +121,16 @@
   },
   {
     "rank": 13,
+    "tool_id": "bc9969a59fb03044",
+    "name": "jackwener/OpenCLI",
+    "url": "https://github.com/jackwener/OpenCLI",
+    "category": "mcp_server",
+    "letter": "A",
+    "score": 0.9,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 14,
     "tool_id": "717ba51b47520225",
     "name": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
@@ -130,20 +140,10 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 14,
+    "rank": 15,
     "tool_id": "1ebd4cb431c81c4f",
     "name": "can1357/oh-my-pi",
     "url": "https://github.com/can1357/oh-my-pi",
-    "category": "mcp_server",
-    "letter": "A",
-    "score": 0.9,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 15,
-    "tool_id": "fc31d0ba2caa8529",
-    "name": "deepset-ai/haystack",
-    "url": "https://github.com/deepset-ai/haystack",
     "category": "mcp_server",
     "letter": "A",
     "score": 0.9,
@@ -481,21 +481,21 @@
   },
   {
     "rank": 49,
-    "tool_id": "c12cde44c23f185d",
-    "name": "ag2ai/ag2",
-    "url": "https://github.com/ag2ai/ag2",
-    "category": "mcp_server",
-    "letter": "A",
-    "score": 0.895,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 50,
     "tool_id": "4b88c907cbb197eb",
     "name": "IvanMurzak/Unity-MCP",
     "url": "https://github.com/IvanMurzak/Unity-MCP",
     "category": "mcp_server",
     "letter": "B",
+    "score": 0.894,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 50,
+    "tool_id": "5a87258851287ccc",
+    "name": "goodnight000/api-anything",
+    "url": "https://github.com/goodnight000/api-anything",
+    "category": "mcp_server",
+    "letter": "A",
     "score": 0.894,
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   }
