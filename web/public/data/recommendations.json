@@ -81,16 +81,6 @@
   },
   {
     "rank": 9,
-    "tool_id": "eab69d436ac6f5d2",
-    "name": "Panniantong/Agent-Reach",
-    "url": "https://github.com/Panniantong/Agent-Reach",
-    "category": "mcp_server",
-    "letter": "A",
-    "score": 0.9,
-    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
-  },
-  {
-    "rank": 10,
     "tool_id": "98d8d012b406fff0",
     "name": "getpaseo/paseo",
     "url": "https://github.com/getpaseo/paseo",
@@ -100,7 +90,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 11,
+    "rank": 10,
     "tool_id": "354cca612204791a",
     "name": "ComposioHQ/composio",
     "url": "https://github.com/ComposioHQ/composio",
@@ -110,7 +100,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 12,
+    "rank": 11,
     "tool_id": "6bb25462214ed79a",
     "name": "alibaba/page-agent",
     "url": "https://github.com/alibaba/page-agent",
@@ -120,7 +110,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 13,
+    "rank": 12,
     "tool_id": "bc9969a59fb03044",
     "name": "jackwener/OpenCLI",
     "url": "https://github.com/jackwener/OpenCLI",
@@ -130,7 +120,7 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 14,
+    "rank": 13,
     "tool_id": "717ba51b47520225",
     "name": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
@@ -140,10 +130,20 @@
     "reasoning": "relevance 1.00; recent activity; matches HYDRA"
   },
   {
-    "rank": 15,
+    "rank": 14,
     "tool_id": "1ebd4cb431c81c4f",
     "name": "can1357/oh-my-pi",
     "url": "https://github.com/can1357/oh-my-pi",
+    "category": "mcp_server",
+    "letter": "A",
+    "score": 0.9,
+    "reasoning": "relevance 1.00; recent activity; matches HYDRA"
+  },
+  {
+    "rank": 15,
+    "tool_id": "fc31d0ba2caa8529",
+    "name": "deepset-ai/haystack",
+    "url": "https://github.com/deepset-ai/haystack",
     "category": "mcp_server",
     "letter": "A",
     "score": 0.9,
